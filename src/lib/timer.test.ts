@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   formatCountdown,
+  formatMinutesSeconds,
+  getCooldownRemainingSeconds,
   getRemainingMs,
   getRemainingSeconds,
   getTimerPhase,
@@ -44,4 +46,34 @@ test('getTimerPhase classifies normal, warning (<=10 min), and critical (<=5 min
   assert.equal(getTimerPhase(301, 10, 5), 'warning');
   assert.equal(getTimerPhase(300, 10, 5), 'critical');
   assert.equal(getTimerPhase(0, 10, 5), 'critical');
+});
+
+test('getCooldownRemainingSeconds computes exact post-submit countdown and clamps to 0', () => {
+  const submittedAt = '2026-12-19T10:00:00.000Z';
+  assert.equal(
+    getCooldownRemainingSeconds(submittedAt, 120, Date.parse('2026-12-19T10:00:00.000Z')),
+    120,
+  );
+  assert.equal(
+    getCooldownRemainingSeconds(submittedAt, 120, Date.parse('2026-12-19T10:00:30.100Z')),
+    90,
+  );
+  assert.equal(
+    getCooldownRemainingSeconds(submittedAt, 120, Date.parse('2026-12-19T10:02:00.000Z')),
+    0,
+  );
+  assert.equal(
+    getCooldownRemainingSeconds(submittedAt, 120, Date.parse('2026-12-19T10:05:00.000Z')),
+    0,
+  );
+  assert.equal(getCooldownRemainingSeconds(null, 120, Date.now()), 0);
+  assert.equal(getCooldownRemainingSeconds('invalid-date', 120, Date.now()), 0);
+});
+
+test('formatMinutesSeconds formats MM:SS cleanly with zero padding', () => {
+  assert.equal(formatMinutesSeconds(120), '02:00');
+  assert.equal(formatMinutesSeconds(65), '01:05');
+  assert.equal(formatMinutesSeconds(9), '00:09');
+  assert.equal(formatMinutesSeconds(0), '00:00');
+  assert.equal(formatMinutesSeconds(-4), '00:00');
 });

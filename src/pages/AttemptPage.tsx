@@ -44,20 +44,6 @@ const OPTION_SIZE_CLASS: Readonly<Record<FontSizeLevel, string>> = {
   lg: 'text-base sm:text-lg',
 };
 
-function tryExitFullscreen(): void {
-  try {
-    if (
-      typeof document !== 'undefined' &&
-      document.fullscreenElement &&
-      typeof document.exitFullscreen === 'function'
-    ) {
-      void document.exitFullscreen().catch(() => undefined);
-    }
-  } catch {
-    // Ignore fullscreen exit failures.
-  }
-}
-
 export function AttemptPage() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
@@ -151,7 +137,6 @@ export function AttemptPage() {
       hasSubmittedRef.current = true;
       setSubmitModalOpen(false);
       submitAttempt(testId, { autoSubmitted });
-      tryExitFullscreen();
       navigate(`/test/${encodeURIComponent(testId)}/result`, { replace: true });
     },
     [submitAttempt, testId, navigate],

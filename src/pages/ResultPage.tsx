@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
   AlertTriangle,
@@ -27,6 +27,10 @@ import {
   resolveLocalizedText,
 } from '@/src/lib/i18n';
 import { formatDurationCompact, scoreAttempt } from '@/src/lib/scoring';
+import {
+  formatMinutesSeconds,
+  getCooldownRemainingSeconds,
+} from '@/src/lib/timer';
 import { useAttemptStore } from '@/src/store/useAttemptStore';
 import { useBookmarkStore } from '@/src/store/useBookmarkStore';
 import { useCustomTestStore } from '@/src/store/useCustomTestStore';
@@ -70,6 +74,45 @@ export function ResultPage() {
     () => findLatestSubmittedAttempt(attempts, testId),
     [attempts, testId],
   );
+
+  const submittedAt = latestSubmitted?.submittedAt ?? null;
+  const [cooldownRemaining, setCooldownRemaining] = useState<number>(() =>
+    getCooldownRemainingSeconds(submittedAt, EXAM_CONFIG.resultCooldownSeconds),
+  );
+
+  useEffect(() => {
+    const syncCooldown = (): void => {
+      setCooldownRemaining(
+        getCooldownRemainingSeconds(
+          submittedAt,
+          EXAM_CONFIG.resultCooldownSeconds,
+        ),
+      );
+    };
+
+    syncCooldown();
+    if (!submittedAt) {
+      return;
+    }
+
+    const initialRemaining = getCooldownRemainingSeconds(
+      submittedAt,
+      EXAM_CONFIG.resultCooldownSeconds,
+    );
+    if (initialRemaining <= 0) {
+      return;
+    }
+
+    const intervalId = window.setInterval(syncCooldown, 1000);
+    window.addEventListener('focus', syncCooldown);
+    document.addEventListener('visibilitychange', syncCooldown);
+
+    return () => {
+      window.clearInterval(intervalId);
+      window.removeEventListener('focus', syncCooldown);
+      document.removeEventListener('visibilitychange', syncCooldown);
+    };
+  }, [submittedAt]);
 
   const test = useMemo(
     () => customTests[testId] ?? getTestById(testId),
@@ -225,6 +268,64 @@ export function ResultPage() {
       </span>
     );
   };
+
+  if (latestSubmitted && cooldownRemaining > 0) {
+    const progressPct = Math.max(
+      0,
+      Math.min(
+        100,
+        ((EXAM_CONFIG.resultCooldownSeconds - cooldownRemaining) /
+          EXAM_CONFIG.resultCooldownSeconds) *
+          100,
+      ),
+    );
+    const formattedCooldown = formatMinutesSeconds(cooldownRemaining);
+
+    return (
+      <div
+        role="status"
+        aria-live="polite"
+        data-testid="result-cooldown-screen"
+        className="fixed inset-0 z-50 bg-white text-slate-900 flex flex-col justify-between items-center px-6 py-10 sm:py-14 select-none"
+      >
+        <div aria-hidden="true" className="h-4" />
+
+        <div className="w-full max-w-md text-center space-y-6">
+          <div className="space-y-2">
+            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">
+              {t.result.cooldown.heading}
+            </h1>
+            <p className="text-sm sm:text-base text-slate-600">
+              {t.result.cooldown.timerLabel}
+            </p>
+          </div>
+
+          <div
+            data-testid="result-cooldown-timer"
+            className="font-mono text-6xl sm:text-7xl font-bold tracking-tight text-blue-800 tabular-nums"
+          >
+            {formattedCooldown}
+          </div>
+
+          <div className="w-full h-1.5 bg-slate-100 rounded-sm overflow-hidden">
+            <div
+              className="h-full bg-blue-700 transition-all duration-1000 ease-linear"
+              style={{ width: `${progressPct}%` }}
+            />
+          </div>
+        </div>
+
+        <footer className="max-w-lg w-full text-center space-y-1.5 border-t border-slate-200 pt-5">
+          <p className="text-xs sm:text-sm font-semibold text-slate-800">
+            {t.result.cooldown.bottomTitle}
+          </p>
+          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            {t.result.cooldown.bottomDescription}
+          </p>
+        </footer>
+      </div>
+    );
+  }
 
   return (
     <main className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-6">

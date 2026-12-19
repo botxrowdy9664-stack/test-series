@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useMatch } from 'react-router-dom';
 import { AppHeader } from '@/src/components/AppHeader';
+import { FullscreenGate } from '@/src/components/FullscreenGate';
 import { AttemptPage } from '@/src/pages/AttemptPage';
 import { BookmarksPage } from '@/src/pages/BookmarksPage';
 import { HistoryPage } from '@/src/pages/HistoryPage';
@@ -48,7 +49,9 @@ export default function App() {
     <BrowserRouter
       future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
     >
-      <AppShell />
+      <FullscreenGate>
+        <AppShell />
+      </FullscreenGate>
     </BrowserRouter>
   );
 }

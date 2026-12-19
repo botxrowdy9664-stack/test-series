@@ -54,6 +54,7 @@ export interface ExamConfig {
   readonly durationMinutes: number;
   readonly warningThresholdMinutes: number;
   readonly criticalThresholdMinutes: number;
+  readonly resultCooldownSeconds: number;
   readonly totalQuestions: number;
   readonly totalMarks: number;
   readonly numericalTolerance: number;

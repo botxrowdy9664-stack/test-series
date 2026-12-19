@@ -4,6 +4,7 @@ export const EXAM_CONFIG: ExamConfig = {
   durationMinutes: 180,
   warningThresholdMinutes: 10,
   criticalThresholdMinutes: 5,
+  resultCooldownSeconds: 120,
   totalQuestions: 75,
   totalMarks: 300,
   numericalTolerance: 0.01,

@@ -173,6 +173,12 @@ export interface Translations {
     readonly noSubmissionTitle: string;
     readonly noSubmissionDescription: string;
     readonly goToInstructions: string;
+    readonly cooldown: {
+      readonly heading: string;
+      readonly timerLabel: string;
+      readonly bottomTitle: string;
+      readonly bottomDescription: string;
+    };
     readonly scorecard: {
       readonly title: string;
       readonly totalScoreLabel: string;
@@ -396,6 +402,13 @@ export interface Translations {
       readonly increaseFont: string;
     };
   };
+  readonly fullscreenGate: {
+    readonly title: string;
+    readonly description: string;
+    readonly button: string;
+    readonly unsupportedError: string;
+    readonly failedError: string;
+  };
 }
 
 export const TRANSLATIONS: Record<Language, Translations> = {
@@ -602,6 +615,13 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       noSubmissionTitle: 'No submitted attempt found',
       noSubmissionDescription: 'Complete and submit a test attempt to view your scorecard and solutions here.',
       goToInstructions: 'Go to Instructions',
+      cooldown: {
+        heading: 'Paper Submitted',
+        timerLabel: 'Your result will appear in',
+        bottomTitle: 'What happens after the countdown?',
+        bottomDescription:
+          'As soon as the 2-minute countdown ends, your complete result—scorecard, subject-wise performance, weak chapter analysis, and question-by-question review—will automatically open on this screen.',
+      },
       scorecard: {
         title: 'Scorecard',
         totalScoreLabel: 'Total Score',
@@ -825,6 +845,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         increaseFont: 'Increase font size',
       },
     },
+    fullscreenGate: {
+      title: 'Fullscreen Mode Required',
+      description:
+        'This website runs strictly in fullscreen mode. Click below to enter fullscreen and continue.',
+      button: 'Enter Fullscreen',
+      unsupportedError:
+        'Fullscreen mode is not supported or allowed in this browser environment.',
+      failedError:
+        'Could not enter fullscreen mode. Please allow fullscreen permissions and click the button again.',
+    },
   },
   hi: {
     brandName: 'जेईई मेन सीबीटी',
@@ -1029,6 +1059,13 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       noSubmissionTitle: 'कोई जमा किया गया प्रयास नहीं मिला',
       noSubmissionDescription: 'अपना स्कोरकार्ड और समाधान देखने के लिए परीक्षा पूरी करके जमा करें।',
       goToInstructions: 'निर्देश पृष्ठ पर जाएँ',
+      cooldown: {
+        heading: 'पेपर जमा हो गया',
+        timerLabel: 'आपका परिणाम इतने समय बाद खुलेगा',
+        bottomTitle: 'काउंटडाउन पूरा होने के बाद क्या होगा?',
+        bottomDescription:
+          '2 मिनट का काउंटडाउन पूरा होते ही आपका पूरा परिणाम—स्कोरकार्ड, विषय-वार प्रदर्शन, कमज़ोर अध्यायों का विश्लेषण और प्रत्येक प्रश्न की समीक्षा—इसी स्क्रीन पर अपने आप खुल जाएगा।',
+      },
       scorecard: {
         title: 'स्कोरकार्ड',
         totalScoreLabel: 'कुल अंक',
@@ -1251,6 +1288,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         decreaseFont: 'फ़ॉन्ट छोटा करें',
         increaseFont: 'फ़ॉन्ट बड़ा करें',
       },
+    },
+    fullscreenGate: {
+      title: 'फ़ुलस्क्रीन मोड आवश्यक है',
+      description:
+        'यह वेबसाइट केवल फ़ुलस्क्रीन मोड में चलती है। आगे बढ़ने के लिए नीचे क्लिक करके फ़ुलस्क्रीन चालू करें।',
+      button: 'फ़ुलस्क्रीन चालू करें',
+      unsupportedError:
+        'इस ब्राउज़र वातावरण में फ़ुलस्क्रीन मोड समर्थित या अनुमत नहीं है।',
+      failedError:
+        'फ़ुलस्क्रीन मोड चालू नहीं हो सका। कृपया फ़ुलस्क्रीन अनुमति दें और फिर से क्लिक करें।',
     },
   },
 };
