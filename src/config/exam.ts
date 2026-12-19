@@ -49,7 +49,7 @@ export const EXAM_CONFIG: ExamConfig = {
     'marked_for_review',
     'answered_and_marked',
   ],
-  defaultTestId: 'sample-mock-1',
+  defaultTestId: 'jee-main-2026-01-21-morning',
 };
 
 export function getTotalConfiguredQuestions(config: ExamConfig): number {

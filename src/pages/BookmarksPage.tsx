@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Bookmark, ChevronDown, ChevronUp, Trash2 } from 'lucide-react';
 import { MathText } from '@/src/components/MathText';
 import { EXAM_CONFIG } from '@/src/config/exam';
-import { SAMPLE_QUESTIONS } from '@/src/data/sampleQuestions';
+import { ALL_SAMPLE_QUESTIONS } from '@/src/data/sampleQuestions';
 import { getTranslations, resolveLocalizedText } from '@/src/lib/i18n';
 import { useBookmarkStore } from '@/src/store/useBookmarkStore';
 import { useCustomTestStore } from '@/src/store/useCustomTestStore';
@@ -23,7 +23,7 @@ export function BookmarksPage() {
 
   const allQuestionsMap = useMemo(() => {
     const map = new Map<string, Question>();
-    for (const q of SAMPLE_QUESTIONS) {
+    for (const q of ALL_SAMPLE_QUESTIONS) {
       map.set(q.id, q);
     }
     for (const test of Object.values(customTests)) {

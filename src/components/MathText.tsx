@@ -25,7 +25,7 @@ export function MathText({ text, className }: MathTextProps) {
 
         if (segment.type === 'inline') {
           return (
-            <span key={index} className="whitespace-nowrap inline-block">
+            <span key={index} className="max-w-full overflow-x-auto">
               <InlineMath math={segment.value} errorColor="#b91c1c" />
             </span>
           );

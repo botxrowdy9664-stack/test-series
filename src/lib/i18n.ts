@@ -154,6 +154,8 @@ export interface Translations {
     readonly integrity: {
       readonly tabSwitchWarning: string;
       readonly fullscreenExitWarning: string;
+      readonly keyboardBlockedWarning: string;
+      readonly contextMenuBlockedWarning: string;
       readonly dismiss: string;
     };
     readonly translationFallbackNotice: string;
@@ -328,6 +330,16 @@ export interface Translations {
       readonly questionCountSingle: string;
       readonly questionsCount: string;
       readonly durationApprox: string;
+      readonly paperCountSingle: string;
+      readonly papersCount: string;
+      readonly localOnlyNote: string;
+      readonly statusNotStarted: string;
+      readonly statusInProgress: string;
+      readonly statusCompleted: string;
+      readonly resumePaper: string;
+      readonly retakePaper: string;
+      readonly viewResult: string;
+      readonly bestScoreInline: string;
     };
     readonly quickLinks: {
       readonly bookmarksTitle: string;
@@ -380,17 +392,8 @@ export interface Translations {
       readonly takeFirstTest: string;
     };
     readonly tools: {
-      readonly darkModeOn: string;
-      readonly darkModeOff: string;
       readonly decreaseFont: string;
       readonly increaseFont: string;
-      readonly scratchpad: string;
-      readonly scratchpadTitle: string;
-      readonly pen: string;
-      readonly eraser: string;
-      readonly clearCanvas: string;
-      readonly closeScratchpad: string;
-      readonly scratchpadHint: string;
     };
   };
 }
@@ -556,7 +559,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       },
       numerical: {
         inputLabel: 'Enter Numerical Answer',
-        placeholder: 'Use keypad or keyboard',
+        placeholder: 'Use on-screen keypad',
         keypadLabel: 'On-screen numeric keypad',
         backspace: 'Backspace',
         clear: 'Clear All',
@@ -579,6 +582,8 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       integrity: {
         tabSwitchWarning: 'Tab switch detected ({count}). Please stay on the exam screen.',
         fullscreenExitWarning: 'Fullscreen exited ({count}). Return to fullscreen for the real exam experience.',
+        keyboardBlockedWarning: 'Keyboard is disabled during the test. Please use only your mouse or touchpad.',
+        contextMenuBlockedWarning: 'Right-click, copy, and paste are disabled during the test.',
         dismiss: 'Dismiss',
       },
       translationFallbackNotice: 'Hindi translation is unavailable for this question. Showing English.',
@@ -754,6 +759,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         questionCountSingle: '1 question',
         questionsCount: '{count} questions',
         durationApprox: '~{minutes} min',
+        paperCountSingle: '1 paper available',
+        papersCount: '{count} papers available',
+        localOnlyNote: 'All progress, answers, and bookmarks are saved locally in this browser.',
+        statusNotStarted: 'Not Started',
+        statusInProgress: 'In Progress',
+        statusCompleted: 'Completed',
+        resumePaper: 'Resume Test',
+        retakePaper: 'Retake',
+        viewResult: 'View Result',
+        bestScoreInline: 'Best: {score}/{max} ({pct}%)',
       },
       quickLinks: {
         bookmarksTitle: 'Bookmarked Questions',
@@ -806,17 +821,8 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         takeFirstTest: 'Take a Mock Test',
       },
       tools: {
-        darkModeOn: 'Switch to dark mode',
-        darkModeOff: 'Switch to light mode',
         decreaseFont: 'Decrease font size',
         increaseFont: 'Increase font size',
-        scratchpad: 'Scratchpad',
-        scratchpadTitle: 'Rough Work Scratchpad',
-        pen: 'Pen',
-        eraser: 'Eraser',
-        clearCanvas: 'Clear',
-        closeScratchpad: 'Close scratchpad',
-        scratchpadHint: 'Draw calculations with mouse, trackpad, or touch. Notes stay while switching questions.',
       },
     },
   },
@@ -981,7 +987,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       },
       numerical: {
         inputLabel: 'संख्यात्मक उत्तर दर्ज करें',
-        placeholder: 'कीपैड या कीबोर्ड का उपयोग करें',
+        placeholder: 'ऑन-स्क्रीन कीपैड का उपयोग करें',
         keypadLabel: 'ऑन-स्क्रीन संख्यात्मक कीपैड',
         backspace: 'बैकस्पेस',
         clear: 'सब साफ़ करें',
@@ -1004,6 +1010,8 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       integrity: {
         tabSwitchWarning: 'टैब परिवर्तन दर्ज हुआ ({count})। कृपया परीक्षा स्क्रीन पर बने रहें।',
         fullscreenExitWarning: 'फ़ुलस्क्रीन बंद हुई ({count})। वास्तविक परीक्षा अनुभव के लिए फ़ुलस्क्रीन में रहें।',
+        keyboardBlockedWarning: 'परीक्षा के दौरान कीबोर्ड बंद है। कृपया केवल माउस या टचपैड का उपयोग करें।',
+        contextMenuBlockedWarning: 'परीक्षा के दौरान राइट-क्लिक, कॉपी और पेस्ट बंद हैं।',
         dismiss: 'बंद करें',
       },
       translationFallbackNotice: 'इस प्रश्न का हिन्दी अनुवाद उपलब्ध नहीं है। अंग्रेज़ी में दिखाया जा रहा है।',
@@ -1178,6 +1186,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         questionCountSingle: '1 प्रश्न',
         questionsCount: '{count} प्रश्न',
         durationApprox: '~{minutes} मिनट',
+        paperCountSingle: '1 पेपर उपलब्ध',
+        papersCount: '{count} पेपर उपलब्ध',
+        localOnlyNote: 'आपकी सभी प्रगति, उत्तर और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।',
+        statusNotStarted: 'शुरू नहीं हुआ',
+        statusInProgress: 'जारी है',
+        statusCompleted: 'पूर्ण',
+        resumePaper: 'परीक्षा जारी रखें',
+        retakePaper: 'फिर से दें',
+        viewResult: 'परिणाम देखें',
+        bestScoreInline: 'सर्वश्रेष्ठ: {score}/{max} ({pct}%)',
       },
       quickLinks: {
         bookmarksTitle: 'बुकमार्क किए गए प्रश्न',
@@ -1230,17 +1248,8 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         takeFirstTest: 'मॉक टेस्ट दें',
       },
       tools: {
-        darkModeOn: 'डार्क मोड चालू करें',
-        darkModeOff: 'लाइट मोड चालू करें',
         decreaseFont: 'फ़ॉन्ट छोटा करें',
         increaseFont: 'फ़ॉन्ट बड़ा करें',
-        scratchpad: 'रफ़ पैड',
-        scratchpadTitle: 'रफ़ कार्य स्क्रैचपैड',
-        pen: 'पेन',
-        eraser: 'इरेज़र',
-        clearCanvas: 'साफ़ करें',
-        closeScratchpad: 'स्क्रैचपैड बंद करें',
-        scratchpadHint: 'माउस, ट्रैकपैड या टच से गणना लिखें। प्रश्न बदलने पर भी आपका रफ़ कार्य सुरक्षित रहता है।',
       },
     },
   },

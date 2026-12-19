@@ -11,13 +11,18 @@ import {
   getTotalConfiguredMarks,
   getTotalConfiguredQuestions,
 } from '@/src/config/exam';
-import { getTestById } from '@/src/data/sampleQuestions';
+import {
+  ALL_SAMPLE_QUESTIONS,
+  SAMPLE_TESTS,
+} from '@/src/data/sampleQuestions';
+import { findUnfinishedAttempt } from '@/src/lib/attempt';
 import {
   formatMarkingScheme,
   getTranslations,
   interpolate,
   resolveLocalizedText,
 } from '@/src/lib/i18n';
+import { scoreAttempt } from '@/src/lib/scoring';
 import {
   buildChapterTest,
   buildSubjectTest,
@@ -28,7 +33,7 @@ import { useAttemptStore } from '@/src/store/useAttemptStore';
 import { useBookmarkStore } from '@/src/store/useBookmarkStore';
 import { useCustomTestStore } from '@/src/store/useCustomTestStore';
 import { useLanguageStore } from '@/src/store/useLanguageStore';
-import type { SubjectId, TestTypeMode } from '@/src/types';
+import type { MockTest, SubjectId, TestTypeMode } from '@/src/types';
 
 export function HomePage() {
   const navigate = useNavigate();
@@ -59,16 +64,59 @@ export function HomePage() {
   const totalQuestions = getTotalConfiguredQuestions(EXAM_CONFIG);
   const totalMarks = getTotalConfiguredMarks(EXAM_CONFIG);
   const defaultId = EXAM_CONFIG.defaultTestId;
-  const sourceTest = useMemo(() => getTestById(defaultId), [defaultId]);
+  const questionBankTest = useMemo<MockTest>(
+    () => ({
+      id: 'question-bank',
+      title: {
+        en: 'Combined Question Bank',
+        hi: 'संयुक्त प्रश्न बैंक',
+      },
+      questions: ALL_SAMPLE_QUESTIONS,
+    }),
+    [],
+  );
 
   const completedAttemptsCount = useMemo(
     () => attempts.filter((a) => a.status === 'submitted').length,
     [attempts],
   );
 
+  const paperStatuses = useMemo(() => {
+    return SAMPLE_TESTS.map((paper) => {
+      const unfinished = findUnfinishedAttempt(attempts, paper.id);
+      const submittedForPaper = attempts.filter(
+        (a) => a.testId === paper.id && a.status === 'submitted',
+      );
+      let bestScore: { score: number; max: number; pct: number } | null = null;
+      for (const att of submittedForPaper) {
+        const result = scoreAttempt(att, paper, EXAM_CONFIG);
+        if (!bestScore || result.totalScore > bestScore.score) {
+          bestScore = {
+            score: result.totalScore,
+            max: result.maxScore,
+            pct: result.percentage,
+          };
+        }
+      }
+      const subjectSummary = EXAM_CONFIG.subjects
+        .map((sub) => {
+          const count = paper.questions.filter((q) => q.subject === sub.id).length;
+          return { id: sub.id, count };
+        })
+        .filter((item) => item.count > 0);
+      return {
+        paper,
+        unfinished,
+        completedCount: submittedForPaper.length,
+        bestScore,
+        subjectSummary,
+      };
+    });
+  }, [attempts]);
+
   const allChapters = useMemo(
-    () => getUniqueChapters(sourceTest.questions),
-    [sourceTest.questions],
+    () => getUniqueChapters(questionBankTest.questions),
+    [questionBankTest.questions],
   );
 
   const filteredChapters = useMemo(() => {
@@ -79,7 +127,7 @@ export function HomePage() {
   }, [allChapters, chapterSubjectFilter]);
 
   const handleStartSubjectTest = (subjectId: SubjectId): void => {
-    const generated = buildSubjectTest(sourceTest, subjectId, EXAM_CONFIG);
+    const generated = buildSubjectTest(questionBankTest, subjectId, EXAM_CONFIG);
     if (!generated) {
       return;
     }
@@ -88,7 +136,7 @@ export function HomePage() {
   };
 
   const handleStartChapterTest = (chapterId: string): void => {
-    const generated = buildChapterTest(sourceTest, chapterId, EXAM_CONFIG);
+    const generated = buildChapterTest(questionBankTest, chapterId, EXAM_CONFIG);
     if (!generated) {
       return;
     }
@@ -234,37 +282,146 @@ export function HomePage() {
         </div>
 
         {testMode === 'full' && (
-          <div className="bg-white border border-slate-200 rounded-md p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
-            <div className="space-y-1.5 max-w-xl">
-              <h3 className="text-base font-bold text-slate-900">
-                {t.study.testTypes.fullMockTitle}
-              </h3>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                {t.study.testTypes.fullMockDesc}
-              </p>
-              <p className="text-xs font-mono text-slate-500 pt-1 tabular-nums">
-                {interpolate(t.study.testTypes.questionsCount, {
-                  count: sourceTest.questions.length,
-                })}{' '}
-                · {EXAM_CONFIG.durationMinutes} {t.common.minutesUnit} ·{' '}
-                {sourceTest.questions.length * EXAM_CONFIG.marking.correct}{' '}
-                {t.common.marksUnit}
-              </p>
+          <div className="space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+              <span className="font-semibold text-slate-700">
+                {SAMPLE_TESTS.length === 1
+                  ? t.study.testTypes.paperCountSingle
+                  : interpolate(t.study.testTypes.papersCount, {
+                      count: SAMPLE_TESTS.length,
+                    })}
+              </span>
+              <span>{t.study.testTypes.localOnlyNote}</span>
             </div>
-            <Link
-              to={`/test/${defaultId}/instructions`}
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-md transition-colors whitespace-nowrap min-h-[44px] shrink-0"
-            >
-              <span>{t.study.testTypes.startFullMock}</span>
-              <ArrowRight className="w-4 h-4" aria-hidden="true" />
-            </Link>
+
+            <div className="space-y-3">
+              {paperStatuses.map(
+                ({
+                  paper,
+                  unfinished,
+                  completedCount,
+                  bestScore,
+                  subjectSummary,
+                }) => {
+                  const titleText = resolveLocalizedText(
+                    paper.title,
+                    language,
+                  ).text;
+                  const duration =
+                    paper.durationMinutes ?? EXAM_CONFIG.durationMinutes;
+                  const maxMarks =
+                    paper.questions.length * EXAM_CONFIG.marking.correct;
+
+                  const statusLabel = unfinished
+                    ? t.study.testTypes.statusInProgress
+                    : completedCount > 0
+                      ? t.study.testTypes.statusCompleted
+                      : t.study.testTypes.statusNotStarted;
+
+                  const statusClass = unfinished
+                    ? 'text-amber-800 bg-amber-50 border-amber-200'
+                    : completedCount > 0
+                      ? 'text-emerald-800 bg-emerald-50 border-emerald-200'
+                      : 'text-slate-600 bg-slate-50 border-slate-200';
+
+                  return (
+                    <article
+                      key={paper.id}
+                      className="bg-white border border-slate-200 rounded-md p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5"
+                    >
+                      <div className="space-y-2 min-w-0">
+                        <div className="flex flex-wrap items-center gap-2.5">
+                          <h3 className="text-base font-bold text-slate-900">
+                            {titleText}
+                          </h3>
+                          <span
+                            className={`px-2 py-0.5 text-[11px] font-semibold border rounded-sm whitespace-nowrap ${statusClass}`}
+                          >
+                            {statusLabel}
+                          </span>
+                        </div>
+
+                        <p className="text-xs font-mono text-slate-600 tabular-nums">
+                          {interpolate(t.study.testTypes.questionsCount, {
+                            count: paper.questions.length,
+                          })}{' '}
+                          · {duration} {t.common.minutesUnit} · {maxMarks}{' '}
+                          {t.common.marksUnit}
+                        </p>
+
+                        <p className="text-xs text-slate-500">
+                          {subjectSummary
+                            .map((s) => `${t.subjects[s.id]}: ${s.count}`)
+                            .join(' · ')}
+                        </p>
+
+                        {bestScore && (
+                          <p className="text-xs font-semibold text-emerald-700 tabular-nums">
+                            {interpolate(t.study.testTypes.bestScoreInline, {
+                              score: bestScore.score,
+                              max: bestScore.max,
+                              pct: bestScore.pct,
+                            })}
+                          </p>
+                        )}
+                      </div>
+
+                      <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                        {unfinished ? (
+                          <Link
+                            to={`/test/${encodeURIComponent(paper.id)}/attempt`}
+                            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-amber-600 hover:bg-amber-700 rounded-md transition-colors whitespace-nowrap min-h-[44px]"
+                          >
+                            <span>{t.study.testTypes.resumePaper}</span>
+                            <ArrowRight
+                              className="w-4 h-4"
+                              aria-hidden="true"
+                            />
+                          </Link>
+                        ) : completedCount > 0 ? (
+                          <>
+                            <Link
+                              to={`/test/${encodeURIComponent(paper.id)}/result`}
+                              className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-200 rounded-md transition-colors whitespace-nowrap min-h-[44px]"
+                            >
+                              <span>{t.study.testTypes.viewResult}</span>
+                            </Link>
+                            <Link
+                              to={`/test/${encodeURIComponent(paper.id)}/instructions`}
+                              className="inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-md transition-colors whitespace-nowrap min-h-[44px]"
+                            >
+                              <span>{t.study.testTypes.retakePaper}</span>
+                              <ArrowRight
+                                className="w-4 h-4"
+                                aria-hidden="true"
+                              />
+                            </Link>
+                          </>
+                        ) : (
+                          <Link
+                            to={`/test/${encodeURIComponent(paper.id)}/instructions`}
+                            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-md transition-colors whitespace-nowrap min-h-[44px]"
+                          >
+                            <span>{t.study.testTypes.startTest}</span>
+                            <ArrowRight
+                              className="w-4 h-4"
+                              aria-hidden="true"
+                            />
+                          </Link>
+                        )}
+                      </div>
+                    </article>
+                  );
+                },
+              )}
+            </div>
           </div>
         )}
 
         {testMode === 'subject' && (
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {EXAM_CONFIG.subjects.map((subject) => {
-              const count = sourceTest.questions.filter(
+              const count = questionBankTest.questions.filter(
                 (q) => q.subject === subject.id,
               ).length;
               const approxMin = getApproxMinutes(count, 10);

@@ -1,0 +1,3015 @@
+{
+  "version": 1,
+  "papers": [
+    {
+      "id": "jee-main-2026-01-22-morning",
+      "durationMinutes": 180,
+      "title": {
+        "en": "JEE Main 2026 - 22 January Morning Session",
+        "hi": "जेईई मेन 2026 - 22 जनवरी प्रातः सत्र"
+      },
+      "questions": [
+        {
+          "id": "j22-math-1",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-vector-algebra",
+          "chapter": {
+            "en": "Vector Algebra",
+            "hi": "सदिश बीजगणित"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Let $\\overrightarrow{AB}=2\\hat i+4\\hat j-5\\hat k$ and $\\overrightarrow{AD}=\\hat i+2\\hat j+\\lambda\\hat k$, where $\\lambda\\in\\mathbb R$. The projection of $\\vec v=\\hat i+\\hat j+\\hat k$ on diagonal $AC$ of parallelogram $ABCD$ has length one unit. If $\\alpha,\\beta$ ($\\alpha>\\beta$) are the roots of $\\lambda^2x^2-6\\lambda x+5=0$, find $2\\alpha-\\beta$.",
+            "hi": "मान लें $\\overrightarrow{AB}=2\\hat i+4\\hat j-5\\hat k$ तथा $\\overrightarrow{AD}=\\hat i+2\\hat j+\\lambda\\hat k$ है, जहाँ $\\lambda\\in\\mathbb R$। समांतर चतुर्भुज $ABCD$ के विकर्ण $AC$ पर सदिश $\\vec v=\\hat i+\\hat j+\\hat k$ का प्रक्षेप एक इकाई लंबाई का है। यदि $\\lambda^2x^2-6\\lambda x+5=0$ के मूल $\\alpha,\\beta$ हैं और $\\alpha>\\beta$, तो $2\\alpha-\\beta$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "1",
+                "hi": "1"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "4",
+                "hi": "4"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "3",
+                "hi": "3"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "6",
+                "hi": "6"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-math-2",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-relations-functions",
+          "chapter": {
+            "en": "Relations and Functions",
+            "hi": "संबंध एवं फलन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Let the relation $R$ on $M=\\{1,2,3,\\ldots,16\\}$ be $R=\\{(x,y):4y=5x-3,\\ x,y\\in M\\}$. What is the minimum number of ordered pairs that must be added to $R$ to make it symmetric?",
+            "hi": "समुच्चय $M=\\{1,2,3,\\ldots,16\\}$ पर संबंध $R=\\{(x,y):4y=5x-3,\\ x,y\\in M\\}$ दिया है। $R$ को सममित बनाने के लिए इसमें न्यूनतम कितने क्रमित युग्म जोड़ने होंगे?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "1",
+                "hi": "1"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "2",
+                "hi": "2"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "4",
+                "hi": "4"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "3",
+                "hi": "3"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-math-3",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-definite-integrals",
+          "chapter": {
+            "en": "Area and Definite Integrals",
+            "hi": "क्षेत्रफल एवं निश्चित समाकलन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "The line $x=-1$ divides the area of the region $\\{(x,y):1+x^2\\le y\\le 3-x\\}$ in the ratio $m:n$, where $\\gcd(m,n)=1$. Find $m+n$.",
+            "hi": "रेखा $x=-1$, क्षेत्र $\\{(x,y):1+x^2\\le y\\le 3-x\\}$ के क्षेत्रफल को $m:n$ के अनुपात में विभाजित करती है, जहाँ $\\gcd(m,n)=1$ है। $m+n$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "25",
+                "hi": "25"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "28",
+                "hi": "28"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "26",
+                "hi": "26"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "27",
+                "hi": "27"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-math-4",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-probability",
+          "chapter": {
+            "en": "Probability",
+            "hi": "प्रायिकता"
+          },
+          "difficulty": "easy",
+          "prompt": {
+            "en": "Two distinct numbers $a$ and $b$ are selected at random from $1,2,3,\\ldots,50$. What is the probability that the product $ab$ is divisible by $3$?",
+            "hi": "$1,2,3,\\ldots,50$ में से दो भिन्न संख्याएँ $a$ और $b$ यादृच्छिक रूप से चुनी जाती हैं। उनके गुणनफल $ab$ के $3$ से विभाज्य होने की प्रायिकता क्या है?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$\\dfrac{561}{1225}$",
+                "hi": "$\\dfrac{561}{1225}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$\\dfrac{664}{1225}$",
+                "hi": "$\\dfrac{664}{1225}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$\\dfrac{272}{1225}$",
+                "hi": "$\\dfrac{272}{1225}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$\\dfrac{8}{25}$",
+                "hi": "$\\dfrac{8}{25}$"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-math-5",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-application-of-derivatives",
+          "chapter": {
+            "en": "Application of Derivatives",
+            "hi": "अवकलज के अनुप्रयोग"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Let $f(x)=x^{2025}-x^{2000}$ for $x\\in[0,1]$. If the minimum value of $f(x)$ on $[0,1]$ is $80^{80}n^{-81}$, find $n$.",
+            "hi": "$f(x)=x^{2025}-x^{2000}$, जहाँ $x\\in[0,1]$, दिया है। यदि अंतराल $[0,1]$ में $f(x)$ का न्यूनतम मान $80^{80}n^{-81}$ है, तो $n$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$-81$",
+                "hi": "$-81$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$-40$",
+                "hi": "$-40$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$-41$",
+                "hi": "$-41$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$-80$",
+                "hi": "$-80$"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-math-6",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-three-dimensional-geometry",
+          "chapter": {
+            "en": "Three Dimensional Geometry",
+            "hi": "त्रिविमीय ज्यामिति"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Let $P(\\alpha,\\beta,\\gamma)$ be the point on the line $\\dfrac{x-1}{2}=\\dfrac{y+1}{-3}=z$ at a distance $4\\sqrt{14}$ from $(1,-1,0)$ and nearer to the origin. The shortest distance between the lines $\\dfrac{x-\\alpha}{1}=\\dfrac{y-\\beta}{2}=\\dfrac{z-\\gamma}{3}$ and $\\dfrac{x+5}{2}=\\dfrac{y-10}{1}=\\dfrac{z-3}{1}$ is:",
+            "hi": "रेखा $\\dfrac{x-1}{2}=\\dfrac{y+1}{-3}=z$ पर स्थित बिंदु $P(\\alpha,\\beta,\\gamma)$ की $(1,-1,0)$ से दूरी $4\\sqrt{14}$ है तथा वह मूलबिंदु के अधिक निकट है। रेखाओं $\\dfrac{x-\\alpha}{1}=\\dfrac{y-\\beta}{2}=\\dfrac{z-\\gamma}{3}$ और $\\dfrac{x+5}{2}=\\dfrac{y-10}{1}=\\dfrac{z-3}{1}$ के बीच की न्यूनतम दूरी ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$7\\sqrt{\\dfrac54}$",
+                "hi": "$7\\sqrt{\\dfrac54}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$4\\sqrt{\\dfrac75}$",
+                "hi": "$4\\sqrt{\\dfrac75}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$4\\sqrt{\\dfrac57}$",
+                "hi": "$4\\sqrt{\\dfrac57}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$2\\sqrt{\\dfrac74}$",
+                "hi": "$2\\sqrt{\\dfrac74}$"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-math-7",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-probability",
+          "chapter": {
+            "en": "Probability",
+            "hi": "प्रायिकता"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "A random variable $X$ has the probability distribution: $P(X=0)=0$, $P(X=1)=2k$, $P(X=2)=k$, $P(X=3)=3k$, $P(X=4)=2k^2$, $P(X=5)=2k$, $P(X=6)=k^2+k$, and $P(X=7)=7k^2$. Find $P(3<X\\le6)$.",
+            "hi": "यादृच्छिक चर $X$ का प्रायिकता वितरण है: $P(X=0)=0$, $P(X=1)=2k$, $P(X=2)=k$, $P(X=3)=3k$, $P(X=4)=2k^2$, $P(X=5)=2k$ तथा $P(X=6)=k^2+k$, $P(X=7)=7k^2$। $P(3<X\\le6)$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "0.34",
+                "hi": "0.34"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "0.22",
+                "hi": "0.22"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "0.64",
+                "hi": "0.64"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "0.33",
+                "hi": "0.33"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-math-8",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-algebraic-equations",
+          "chapter": {
+            "en": "Algebraic Equations and Modulus",
+            "hi": "बीजीय समीकरण एवं मापांक"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "The number of distinct real solutions of $x|x+4|+3|x+2|+10=0$ is:",
+            "hi": "समीकरण $x|x+4|+3|x+2|+10=0$ के भिन्न वास्तविक हलों की संख्या कितनी है?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "3",
+                "hi": "3"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "1",
+                "hi": "1"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "0",
+                "hi": "0"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "2",
+                "hi": "2"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-math-9",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-fundamental-theorem-calculus",
+          "chapter": {
+            "en": "Differentiation and Definite Integrals",
+            "hi": "अवकलन एवं निश्चित समाकलन"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Let $f:[1,\\infty)\\to\\mathbb R$ be differentiable. If $6\\int_1^x f(t)\\,dt=3xf(x)+x^3-4$ for all $x\\ge1$, find $f(2)-f(3)$.",
+            "hi": "मान लें $f:[1,\\infty)\\to\\mathbb R$ अवकलनीय फलन है। यदि सभी $x\\ge1$ के लिए $6\\int_1^x f(t)\\,dt=3xf(x)+x^3-4$ है, तो $f(2)-f(3)$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$-4$",
+                "hi": "$-4$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$-3$",
+                "hi": "$-3$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$4$",
+                "hi": "$4$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$3$",
+                "hi": "$3$"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-math-10",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-conic-sections",
+          "chapter": {
+            "en": "Conic Sections",
+            "hi": "शांकव"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "If the line $\\alpha x+2y=1$, where $\\alpha\\in\\mathbb R$, does not intersect the hyperbola $x^2-9y^2=9$, which of the following is a possible value of $\\alpha$?",
+            "hi": "यदि रेखा $\\alpha x+2y=1$, जहाँ $\\alpha\\in\\mathbb R$, अतिपरवलय $x^2-9y^2=9$ को नहीं काटती है, तो निम्न में से $\\alpha$ का संभावित मान कौन-सा है?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "0.6",
+                "hi": "0.6"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "0.8",
+                "hi": "0.8"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "0.5",
+                "hi": "0.5"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "0.7",
+                "hi": "0.7"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-math-11",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-three-dimensional-geometry",
+          "chapter": {
+            "en": "Three Dimensional Geometry",
+            "hi": "त्रिविमीय ज्यामिति"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "The image of point $P(1,2,a)$ in the line $\\dfrac{x-6}{3}=\\dfrac{y-7}{2}=\\dfrac{7-z}{2}$ is $Q(5,b,c)$. Find $a^2+b^2+c^2$.",
+            "hi": "बिंदु $P(1,2,a)$ का रेखा $\\dfrac{x-6}{3}=\\dfrac{y-7}{2}=\\dfrac{7-z}{2}$ के सापेक्ष प्रतिबिंब $Q(5,b,c)$ है। $a^2+b^2+c^2$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "293",
+                "hi": "293"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "264",
+                "hi": "264"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "298",
+                "hi": "298"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "283",
+                "hi": "283"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-math-12",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-circles",
+          "chapter": {
+            "en": "Circles",
+            "hi": "वृत्त"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Let the values of $r$ for which the circles $(x+1)^2+(y+4)^2=r^2$ and $x^2+y^2-4x-2y-4=0$ intersect at two distinct points form the interval $(\\alpha,\\beta)$. Find $\\alpha\\beta$.",
+            "hi": "वे $r$ मान जिनके लिए वृत्त $(x+1)^2+(y+4)^2=r^2$ तथा $x^2+y^2-4x-2y-4=0$ दो भिन्न बिंदुओं पर प्रतिच्छेद करते हैं, अंतराल $(\\alpha,\\beta)$ बनाते हैं। $\\alpha\\beta$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "25",
+                "hi": "25"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "20",
+                "hi": "20"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "21",
+                "hi": "21"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "24",
+                "hi": "24"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-math-13",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-matrices-determinants",
+          "chapter": {
+            "en": "Matrices and Determinants",
+            "hi": "आव्यूह एवं सारणिक"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "If $A=\\begin{pmatrix}2&3\\\\3&5\\end{pmatrix}$, find the determinant of $A^{2025}-3A^{2024}+A^{2023}$.",
+            "hi": "यदि $A=\\begin{pmatrix}2&3\\\\3&5\\end{pmatrix}$ है, तो $A^{2025}-3A^{2024}+A^{2023}$ का सारणिक ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "28",
+                "hi": "28"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "12",
+                "hi": "12"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "24",
+                "hi": "24"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "16",
+                "hi": "16"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-math-14",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-domain-range",
+          "chapter": {
+            "en": "Domain and Inverse Trigonometric Functions",
+            "hi": "प्रांत एवं प्रतिलोम त्रिकोणमितीय फलन"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "If the domain of $f(x)=\\sin^{-1}\\!\\left(\\dfrac{5-x}{3+2x}\\right)+\\dfrac{1}{\\log_e(10-x)}$ is $(-\\infty,\\alpha]\\cup[\\beta,\\gamma)-\\{\\delta\\}$, find $6(\\alpha+\\beta+\\gamma+\\delta)$.",
+            "hi": "यदि फलन $f(x)=\\sin^{-1}\\!\\left(\\dfrac{5-x}{3+2x}\\right)+\\dfrac{1}{\\log_e(10-x)}$ का प्रांत $(-\\infty,\\alpha]\\cup[\\beta,\\gamma)-\\{\\delta\\}$ है, तो $6(\\alpha+\\beta+\\gamma+\\delta)$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "70",
+                "hi": "70"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "66",
+                "hi": "66"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "67",
+                "hi": "67"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "68",
+                "hi": "68"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-math-15",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-greatest-integer-function",
+          "chapter": {
+            "en": "Definite Integration and Greatest Integer Function",
+            "hi": "निश्चित समाकलन एवं महत्तम पूर्णांक फलन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Evaluate $\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\frac{1}{[x]+4}\\,dx$, where $[\\,\\cdot\\,]$ denotes the greatest integer function.",
+            "hi": "समाकल $\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\frac{1}{[x]+4}\\,dx$ का मान ज्ञात कीजिए, जहाँ $[\\,\\cdot\\,]$ महत्तम पूर्णांक फलन को दर्शाता है।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$\\dfrac1{60}(21\\pi-1)$",
+                "hi": "$\\dfrac1{60}(21\\pi-1)$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$\\dfrac1{60}(\\pi-7)$",
+                "hi": "$\\dfrac1{60}(\\pi-7)$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$\\dfrac7{60}(3\\pi-1)$",
+                "hi": "$\\dfrac7{60}(3\\pi-1)$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$\\dfrac7{60}(\\pi-3)$",
+                "hi": "$\\dfrac7{60}(\\pi-3)$"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-math-16",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-binomial-theorem",
+          "chapter": {
+            "en": "Binomial Theorem",
+            "hi": "द्विपद प्रमेय"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "The coefficient of $x^{48}$ in $(1+x)+2(1+x)^2+3(1+x)^3+\\cdots+100(1+x)^{100}$ is:",
+            "hi": "$(1+x)+2(1+x)^2+3(1+x)^3+\\cdots+100(1+x)^{100}$ में $x^{48}$ का गुणांक है:"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$100\\binom{100}{49}-\\binom{100}{50}$",
+                "hi": "$100\\binom{100}{49}-\\binom{100}{50}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$\\binom{100}{50}+\\binom{101}{49}$",
+                "hi": "$\\binom{100}{50}+\\binom{101}{49}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$100\\binom{100}{49}-\\binom{100}{48}$",
+                "hi": "$100\\binom{100}{49}-\\binom{100}{48}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$100\\binom{101}{49}-\\binom{101}{50}$",
+                "hi": "$100\\binom{101}{49}-\\binom{101}{50}$"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-math-17",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-parabola",
+          "chapter": {
+            "en": "Parabola",
+            "hi": "परवलय"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "If the chord joining $P_1(x_1,y_1)$ and $P_2(x_2,y_2)$ on the parabola $y^2=12x$ subtends a right angle at the vertex, find $x_1x_2-y_1y_2$.",
+            "hi": "परवलय $y^2=12x$ पर स्थित बिंदुओं $P_1(x_1,y_1)$ तथा $P_2(x_2,y_2)$ को मिलाने वाली जीवा शीर्ष पर समकोण बनाती है। $x_1x_2-y_1y_2$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "288",
+                "hi": "288"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "280",
+                "hi": "280"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "284",
+                "hi": "284"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "292",
+                "hi": "292"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-math-18",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-inverse-trigonometry",
+          "chapter": {
+            "en": "Inverse Trigonometric Functions",
+            "hi": "प्रतिलोम त्रिकोणमितीय फलन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "The number of solutions of $\\tan^{-1}(4x)+\\tan^{-1}(6x)=\\dfrac{\\pi}{6}$ in $-\\dfrac{1}{2\\sqrt6}<x<\\dfrac{1}{2\\sqrt6}$ is:",
+            "hi": "अंतराल $-\\dfrac{1}{2\\sqrt6}<x<\\dfrac{1}{2\\sqrt6}$ में समीकरण $\\tan^{-1}(4x)+\\tan^{-1}(6x)=\\dfrac{\\pi}{6}$ के हलों की संख्या कितनी है?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "3",
+                "hi": "3"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "0",
+                "hi": "0"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "1",
+                "hi": "1"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "2",
+                "hi": "2"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-math-19",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-differential-equations",
+          "chapter": {
+            "en": "Differential Equations",
+            "hi": "अवकल समीकरण"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Let $y=y(x)$ be the solution of $x\\,dy-y\\,dx=\\sqrt{x^2+y^2}\\,dx$, for $x>0$, with $y(1)=0$. Find $y(3)$.",
+            "hi": "$x>0$ के लिए अवकल समीकरण $x\\,dy-y\\,dx=\\sqrt{x^2+y^2}\\,dx$ का हल $y=y(x)$ है तथा $y(1)=0$ है। $y(3)$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "4",
+                "hi": "4"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "6",
+                "hi": "6"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "1",
+                "hi": "1"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "2",
+                "hi": "2"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-math-20",
+          "subject": "mathematics",
+          "type": "mcq",
+          "chapterId": "math-sequences-series",
+          "chapter": {
+            "en": "Sequences and Series",
+            "hi": "अनुक्रम एवं श्रेणी"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "The sum of the first four terms of an arithmetic progression is $6$ and the sum of its first six terms is $4$. Find the sum of its first twelve terms.",
+            "hi": "किसी अंकगणितीय श्रेणी के प्रथम चार पदों का योग $6$ तथा प्रथम छह पदों का योग $4$ है। इसके प्रथम बारह पदों का योग ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$-20$",
+                "hi": "$-20$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$-24$",
+                "hi": "$-24$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$-26$",
+                "hi": "$-26$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$-22$",
+                "hi": "$-22$"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-math-21",
+          "subject": "mathematics",
+          "type": "numerical",
+          "chapterId": "math-complex-numbers",
+          "chapter": {
+            "en": "Complex Numbers",
+            "hi": "सम्मिश्र संख्याएँ"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Let $\\alpha=\\dfrac{-1+i\\sqrt3}{2}$ and $\\beta=\\dfrac{-1-i\\sqrt3}{2}$, where $i=\\sqrt{-1}$. If $(7-7\\alpha+9\\beta)^{20}+(9+7\\alpha-7\\beta)^{20}+(-7+9\\alpha+7\\beta)^{20}+(14+7\\alpha+7\\beta)^{20}=m^{10}$, find $m$.",
+            "hi": "मान लें $\\alpha=\\dfrac{-1+i\\sqrt3}{2}$ तथा $\\beta=\\dfrac{-1-i\\sqrt3}{2}$ है, जहाँ $i=\\sqrt{-1}$। यदि $(7-7\\alpha+9\\beta)^{20}+(9+7\\alpha-7\\beta)^{20}+(-7+9\\alpha+7\\beta)^{20}+(14+7\\alpha+7\\beta)^{20}=m^{10}$ है, तो $m$ ज्ञात कीजिए।"
+          },
+          "correctNumeric": 49
+        },
+        {
+          "id": "j22-math-22",
+          "subject": "mathematics",
+          "type": "numerical",
+          "chapterId": "math-matrices-determinants",
+          "chapter": {
+            "en": "Matrices and Determinants",
+            "hi": "आव्यूह एवं सारणिक"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Let $A$ be a $3\\times3$ matrix such that $A+A^T=O$. Given $A^{-1}\\begin{pmatrix}1\\\\-1\\\\0\\end{pmatrix}=\\begin{pmatrix}3\\\\2\\\\2\\end{pmatrix}$ and $A^{2}\\begin{pmatrix}1\\\\-1\\\\0\\end{pmatrix}=\\begin{pmatrix}-3\\\\19\\\\-24\\end{pmatrix}$, suppose $\\det\\!\\left(\\operatorname{adj}(2\\operatorname{adj}(A+I))\\right)=2^\\alpha3^\\beta11^\\gamma$, where $\\alpha,\\beta,\\gamma$ are non-negative integers. Find $\\alpha+\\beta+\\gamma$.",
+            "hi": "मान लें $A$ एक $3\\times3$ आव्यूह है तथा $A+A^T=O$ है। दिया है $A^{-1}\\begin{pmatrix}1\\\\-1\\\\0\\end{pmatrix}=\\begin{pmatrix}3\\\\2\\\\2\\end{pmatrix}$ तथा $A^{2}\\begin{pmatrix}1\\\\-1\\\\0\\end{pmatrix}=\\begin{pmatrix}-3\\\\19\\\\-24\\end{pmatrix}$। यदि $\\det\\!\\left(\\operatorname{adj}(2\\operatorname{adj}(A+I))\\right)=2^\\alpha3^\\beta11^\\gamma$ है, जहाँ $\\alpha,\\beta,\\gamma$ ऋणेतर पूर्णांक हैं, तो $\\alpha+\\beta+\\gamma$ ज्ञात कीजिए।"
+          },
+          "correctNumeric": 18
+        },
+        {
+          "id": "j22-math-23",
+          "subject": "mathematics",
+          "type": "numerical",
+          "chapterId": "math-indefinite-integration",
+          "chapter": {
+            "en": "Indefinite Integration",
+            "hi": "अनिश्चित समाकलन"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "If $\\displaystyle\\int(\\sin x)^{-11/2}(\\cos x)^{-5/2}\\,dx=-\\dfrac{p_1}{q_1}(\\cot x)^{9/2}-\\dfrac{p_2}{q_2}(\\cot x)^{5/2}-\\dfrac{p_3}{q_3}(\\cot x)^{1/2}+\\dfrac{p_4}{q_4}(\\cot x)^{-3/2}+C$, where $p_i,q_i$ are positive coprime integers for $i=1,2,3,4$, find $\\dfrac{15p_1p_2p_3p_4}{q_1q_2q_3q_4}$.",
+            "hi": "यदि $\\displaystyle\\int(\\sin x)^{-11/2}(\\cos x)^{-5/2}\\,dx=-\\dfrac{p_1}{q_1}(\\cot x)^{9/2}-\\dfrac{p_2}{q_2}(\\cot x)^{5/2}-\\dfrac{p_3}{q_3}(\\cot x)^{1/2}+\\dfrac{p_4}{q_4}(\\cot x)^{-3/2}+C$ है, जहाँ $i=1,2,3,4$ के लिए $p_i,q_i$ धनात्मक सह-अभाज्य पूर्णांक हैं, तो $\\dfrac{15p_1p_2p_3p_4}{q_1q_2q_3q_4}$ ज्ञात कीजिए।"
+          },
+          "correctNumeric": 6
+        },
+        {
+          "id": "j22-math-24",
+          "subject": "mathematics",
+          "type": "numerical",
+          "chapterId": "math-trigonometry",
+          "chapter": {
+            "en": "Trigonometry",
+            "hi": "त्रिकोणमिति"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "If $\\displaystyle\\frac{\\cos^2 48^\\circ-\\sin^2 12^\\circ}{\\sin^2 24^\\circ-\\sin^2 6^\\circ}=\\frac{\\alpha+\\beta\\sqrt5}{2}$, where $\\alpha,\\beta\\in\\mathbb N$, find $\\alpha+\\beta$.",
+            "hi": "यदि $\\displaystyle\\frac{\\cos^2 48^\\circ-\\sin^2 12^\\circ}{\\sin^2 24^\\circ-\\sin^2 6^\\circ}=\\frac{\\alpha+\\beta\\sqrt5}{2}$ है, जहाँ $\\alpha,\\beta\\in\\mathbb N$ हैं, तो $\\alpha+\\beta$ ज्ञात कीजिए।"
+          },
+          "correctNumeric": 4
+        },
+        {
+          "id": "j22-math-25",
+          "subject": "mathematics",
+          "type": "numerical",
+          "chapterId": "math-permutations-combinations",
+          "chapter": {
+            "en": "Permutations and Combinations",
+            "hi": "क्रमचय एवं संचय"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "In triangle $ABC$, four points $p_1,p_2,p_3,p_4$ lie on side $AB$, five points $p_5,p_6,p_7,p_8,p_9$ lie on side $BC$, and four points $p_{10},p_{11},p_{12},p_{13}$ lie on side $AC$. None is a vertex of the triangle. Find the total number of pentagons that can be formed using these 13 points as vertices.",
+            "hi": "त्रिभुज $ABC$ की भुजा $AB$ पर चार बिंदु $p_1,p_2,p_3,p_4$, भुजा $BC$ पर पाँच बिंदु $p_5,p_6,p_7,p_8,p_9$ तथा भुजा $AC$ पर चार बिंदु $p_{10},p_{11},p_{12},p_{13}$ हैं। इनमें से कोई भी बिंदु त्रिभुज का शीर्ष नहीं है। इन 13 बिंदुओं को शीर्ष मानकर बनने वाले कुल पंचभुजों की संख्या ज्ञात कीजिए।"
+          },
+          "correctNumeric": 660
+        },
+        {
+          "id": "j22-phy-26",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-rotational-motion",
+          "chapter": {
+            "en": "Rotational Motion",
+            "hi": "घूर्णन गति"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "A solid sphere of mass $5\\,\\text{kg}$ and radius $10\\,\\text{cm}$ is in contact with another solid sphere of mass $10\\,\\text{kg}$ and radius $20\\,\\text{cm}$. Find the moment of inertia of the pair about the common tangent passing through their point of contact (in $\\text{kg}\\,\\text{m}^2$).",
+            "hi": "$5\\,\\text{kg}$ द्रव्यमान तथा $10\\,\\text{cm}$ त्रिज्या वाला ठोस गोला, $10\\,\\text{kg}$ द्रव्यमान तथा $20\\,\\text{cm}$ त्रिज्या वाले दूसरे ठोस गोले के संपर्क में है। संपर्क बिंदु से गुजरने वाली उभयनिष्ठ स्पर्शरेखा के परितः दोनों गोलों का जड़त्व आघूर्ण ($\\text{kg}\\,\\text{m}^2$ में) ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "0.36",
+                "hi": "0.36"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "0.72",
+                "hi": "0.72"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "0.18",
+                "hi": "0.18"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "0.63",
+                "hi": "0.63"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-phy-27",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-atoms-nuclei",
+          "chapter": {
+            "en": "Atoms and Nuclei",
+            "hi": "परमाणु एवं नाभिक"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "A $7.9\\,\\text{MeV}$ alpha particle scatters from a target material of atomic number $79$. Estimate the diameter of the target nuclei. Use $\\dfrac{1}{4\\pi\\epsilon_0}=9\\times10^9\\,\\text{N m}^2/\\text{C}^2$ and electron charge $e=1.6\\times10^{-19}\\,\\text{C}$.",
+            "hi": "$7.9\\,\\text{MeV}$ ऊर्जा वाला $\\alpha$-कण परमाणु क्रमांक $79$ वाले लक्ष्य पदार्थ से प्रकीर्णित होता है। लक्ष्य नाभिकों का व्यास लगभग ज्ञात कीजिए। $\\dfrac{1}{4\\pi\\epsilon_0}=9\\times10^9\\,\\text{N m}^2/\\text{C}^2$ तथा इलेक्ट्रॉन का आवेश $e=1.6\\times10^{-19}\\,\\text{C}$ लें।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$5.76\\times10^{-14}\\,\\text{m}$",
+                "hi": "$5.76\\times10^{-14}\\,\\text{m}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$1.44\\times10^{-13}\\,\\text{m}$",
+                "hi": "$1.44\\times10^{-13}\\,\\text{m}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$2.88\\times10^{-14}\\,\\text{m}$",
+                "hi": "$2.88\\times10^{-14}\\,\\text{m}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$1.69\\times10^{-12}\\,\\text{m}$",
+                "hi": "$1.69\\times10^{-12}\\,\\text{m}$"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-phy-28",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-electrostatics",
+          "chapter": {
+            "en": "Electrostatics",
+            "hi": "स्थिरवैद्युतिकी"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Six point charges are placed at angular intervals of $60^\\circ$ on a circle of radius $R$. As shown in the source figure (page 4), the charges are $+Q$ at the top, upper-right, lower-right, bottom and lower-left positions, and $-Q$ at the upper-left position. Find the net electric field at the centre. ($\\epsilon_0$ is the permittivity of free space.)",
+            "hi": "त्रिज्या $R$ के वृत्त की परिधि पर $60^\\circ$ के कोणीय अंतराल पर छह बिंदु आवेश रखे हैं। मूल चित्र (पृष्ठ 4) के अनुसार ऊपर, ऊपरी-दाएँ, निचले-दाएँ, नीचे तथा निचले-बाएँ स्थानों पर $+Q$ और ऊपरी-बाएँ स्थान पर $-Q$ है। केंद्र पर परिणामी विद्युत क्षेत्र ज्ञात कीजिए। ($\\epsilon_0$ निर्वात की विद्युतशीलता है।)"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$-\\dfrac{5Q}{8\\pi\\epsilon_0R^2}(\\hat i+\\sqrt3\\hat j)$",
+                "hi": "$-\\dfrac{5Q}{8\\pi\\epsilon_0R^2}(\\hat i+\\sqrt3\\hat j)$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$-\\dfrac{Q}{4\\pi\\epsilon_0R^2}(\\sqrt3\\hat i-\\hat j)$",
+                "hi": "$-\\dfrac{Q}{4\\pi\\epsilon_0R^2}(\\sqrt3\\hat i-\\hat j)$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$-\\dfrac{5Q}{8\\pi\\epsilon_0R^2}(\\hat i-3\\hat j)$",
+                "hi": "$-\\dfrac{5Q}{8\\pi\\epsilon_0R^2}(\\hat i-3\\hat j)$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$\\dfrac{Q}{4\\pi\\epsilon_0R^2}(\\sqrt3\\hat i-\\hat j)$",
+                "hi": "$\\dfrac{Q}{4\\pi\\epsilon_0R^2}(\\sqrt3\\hat i-\\hat j)$"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-phy-29",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-electromagnetic-induction",
+          "chapter": {
+            "en": "Electromagnetic Induction",
+            "hi": "विद्युतचुंबकीय प्रेरण"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "A vertical smooth conducting loop has two parallel rails $PX$ and $QY$ separated by $l$ and total resistance $R$. A uniform magnetic field $B$ is perpendicular to the plane of the loop. A conducting rod $CD$ of length $L$ ($L>l$), mass $m$, bridges the rails and slides down under gravity. Find its terminal speed.",
+            "hi": "एक ऊर्ध्वाधर चिकने चालक लूप में दो समानांतर रेलें $PX$ तथा $QY$ हैं, जिनके बीच दूरी $l$ है और कुल प्रतिरोध $R$ है। लूप के तल के लंबवत समान चुंबकीय क्षेत्र $B$ है। लंबाई $L$ ($L>l$) तथा द्रव्यमान $m$ की चालक छड़ $CD$ रेलों को जोड़ती है और गुरुत्व के कारण नीचे सरकती है। इसकी सीमांत चाल ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$\\dfrac{2mgR}{B^2l^2}$",
+                "hi": "$\\dfrac{2mgR}{B^2l^2}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$\\dfrac{8mgR}{B^2l^2}$",
+                "hi": "$\\dfrac{8mgR}{B^2l^2}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$\\dfrac{2mgR}{B^2L^2}$",
+                "hi": "$\\dfrac{2mgR}{B^2L^2}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$\\dfrac{mgR}{B^2l^2}$",
+                "hi": "$\\dfrac{mgR}{B^2l^2}$"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-phy-30",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-gravitation",
+          "chapter": {
+            "en": "Gravitation",
+            "hi": "गुरुत्वाकर्षण"
+          },
+          "difficulty": "easy",
+          "prompt": {
+            "en": "The escape velocity from spherical planet A is $10\\,\\text{km/s}$. Planet B has both density and radius equal to $10\\%$ of those of planet A. Find the escape velocity from B in $\\text{m/s}$.",
+            "hi": "गोलाकार ग्रह A का पलायन वेग $10\\,\\text{km/s}$ है। ग्रह B का घनत्व और त्रिज्या, दोनों ग्रह A के मानों के $10\\%$ हैं। ग्रह B का पलायन वेग $\\text{m/s}$ में ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "1000",
+                "hi": "1000"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$200\\sqrt5$",
+                "hi": "$200\\sqrt5$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$100\\sqrt{10}$",
+                "hi": "$100\\sqrt{10}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$1000\\sqrt2$",
+                "hi": "$1000\\sqrt2$"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-phy-31",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-current-electricity",
+          "chapter": {
+            "en": "Current Electricity",
+            "hi": "विद्युत धारा"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "A metre bridge with resistances $R_1$ and $R_2$ is balanced at a null point $40\\,\\text{cm}$ from end $P$. When a $16\\,\\Omega$ resistance is connected in parallel with $R_2$, the null point shifts to $50\\,\\text{cm}$ from $P$. Find $R_1$ and $R_2$.",
+            "hi": "$R_1$ तथा $R_2$ प्रतिरोधों वाला मीटर ब्रिज, छोर $P$ से $40\\,\\text{cm}$ पर संतुलित है। जब $R_2$ के समानांतर $16\\,\\Omega$ प्रतिरोध जोड़ा जाता है, तो शून्य बिंदु $P$ से $50\\,\\text{cm}$ पर आ जाता है। $R_1$ तथा $R_2$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$R_2=16\\,\\Omega,\\ R_1=\\dfrac{16}{3}\\,\\Omega$",
+                "hi": "$R_2=16\\,\\Omega,\\ R_1=\\dfrac{16}{3}\\,\\Omega$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$R_2=4\\,\\Omega,\\ R_1=\\dfrac43\\,\\Omega$",
+                "hi": "$R_2=4\\,\\Omega,\\ R_1=\\dfrac43\\,\\Omega$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$R_2=8\\,\\Omega,\\ R_1=\\dfrac{16}{3}\\,\\Omega$",
+                "hi": "$R_2=8\\,\\Omega,\\ R_1=\\dfrac{16}{3}\\,\\Omega$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$R_2=12\\,\\Omega,\\ R_1=\\dfrac{12}{3}\\,\\Omega$",
+                "hi": "$R_2=12\\,\\Omega,\\ R_1=\\dfrac{12}{3}\\,\\Omega$"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-phy-32",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-projectile-motion",
+          "chapter": {
+            "en": "Projectile Motion",
+            "hi": "प्रक्षेप्य गति"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "A projectile is thrown at an angle of $60^\\circ$ to the horizontal. Its speed is $20\\,\\text{m/s}$ when its direction of motion is at $45^\\circ$ to the horizontal. Find its initial speed.",
+            "hi": "एक प्रक्षेप्य क्षैतिज से $60^\\circ$ के कोण पर फेंका जाता है। जब इसकी गति की दिशा क्षैतिज से $45^\\circ$ पर होती है, तब इसकी चाल $20\\,\\text{m/s}$ है। इसका प्रारंभिक वेग ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$40\\sqrt2\\,\\text{m/s}$",
+                "hi": "$40\\sqrt2\\,\\text{m/s}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$40\\,\\text{m/s}$",
+                "hi": "$40\\,\\text{m/s}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$20\\sqrt3\\,\\text{m/s}$",
+                "hi": "$20\\sqrt3\\,\\text{m/s}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$20\\sqrt2\\,\\text{m/s}$",
+                "hi": "$20\\sqrt2\\,\\text{m/s}$"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-phy-33",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-mechanical-properties-of-fluids",
+          "chapter": {
+            "en": "Mechanical Properties of Fluids",
+            "hi": "द्रवों के यांत्रिक गुण"
+          },
+          "difficulty": "easy",
+          "prompt": {
+            "en": "Consider the statements: I. Pressure of a fluid is exerted only on a solid surface in contact because fluid pressure does not exist everywhere in a fluid at rest. II. Excess potential energy of molecules at a liquid surface, compared with the interior, results in surface tension. Choose the correct option.",
+            "hi": "कथनों पर विचार कीजिए: I. द्रव का दाब केवल संपर्क में स्थित ठोस सतह पर लगता है, क्योंकि स्थिर द्रव में दाब हर जगह उपस्थित नहीं होता। II. द्रव की सतह पर अणुओं की आंतरिक भाग की तुलना में अधिक स्थितिज ऊर्जा के कारण पृष्ठ तनाव उत्पन्न होता है। सही विकल्प चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "Statement I is true but Statement II is false",
+                "hi": "कथन I सत्य है, परंतु कथन II असत्य है"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "Both Statement I and Statement II are false",
+                "hi": "कथन I तथा कथन II दोनों असत्य हैं"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "Both Statement I and Statement II are true",
+                "hi": "कथन I तथा कथन II दोनों सत्य हैं"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "Statement I is false but Statement II is true",
+                "hi": "कथन I असत्य है, परंतु कथन II सत्य है"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-phy-34",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-semiconductor-electronics",
+          "chapter": {
+            "en": "Semiconductor Electronics and Logic Gates",
+            "hi": "अर्धचालक इलेक्ट्रॉनिकी एवं लॉजिक गेट"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "The circuit uses two NOR gates with their inputs tied together, one each for inputs A and B; their outputs feed a NAND gate. Inputs C and D feed a NOR gate. The upper and lower gate sections are connected through a resistor and LED as shown in the source circuit (page 5). Which combination of inputs A, B, C, D causes the LED to glow?",
+            "hi": "परिपथ में दो NOR गेट हैं जिनके दोनों इनपुट आपस में जुड़े हैं; इनमें क्रमशः A तथा B इनपुट दिए जाते हैं। उनके आउटपुट एक NAND गेट में जाते हैं। C तथा D इनपुट एक NOR गेट में जाते हैं। ऊपर तथा नीचे के गेट भाग पृष्ठ 5 के मूल परिपथ के अनुसार प्रतिरोधक और LED के माध्यम से जुड़े हैं। A, B, C, D का कौन-सा संयोजन LED जलाता है?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "0100",
+                "hi": "0100"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "0011",
+                "hi": "0011"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "1000",
+                "hi": "1000"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "1101",
+                "hi": "1101"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-phy-35",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-gravitation",
+          "chapter": {
+            "en": "Gravitation",
+            "hi": "गुरुत्वाकर्षण"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Four particles of masses $M,2M,3M,4M$ are placed at the corners of a square as shown on page 6: top-left $4M$, top-right $3M$, bottom-left $M$, bottom-right $2M$. The net gravitational force at the centre is $F_1$. After interchanging $3M$ and $4M$, it is $F_2$. If $F_1/F_2=\\alpha/\\sqrt5$, find $\\alpha$.",
+            "hi": "$M,2M,3M,4M$ द्रव्यमान के चार कण वर्ग के शीर्षों पर पृष्ठ 6 के चित्रानुसार रखे हैं: ऊपर-बाएँ $4M$, ऊपर-दाएँ $3M$, नीचे-बाएँ $M$ तथा नीचे-दाएँ $2M$। केंद्र पर परिणामी गुरुत्वाकर्षण बल $F_1$ है। $3M$ तथा $4M$ को आपस में बदलने पर बल $F_2$ हो जाता है। यदि $F_1/F_2=\\alpha/\\sqrt5$ है, तो $\\alpha$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "2",
+                "hi": "2"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "3",
+                "hi": "3"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "1",
+                "hi": "1"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$2\\sqrt5$",
+                "hi": "$2\\sqrt5$"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-phy-36",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-atoms-nuclei",
+          "chapter": {
+            "en": "Atoms and Nuclei",
+            "hi": "परमाणु एवं नाभिक"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Find the minimum photon frequency required to break a particle of mass $15.348\\,\\text{amu}$ into four alpha particles. Given: mass of a helium nucleus $=4.002\\,\\text{amu}$, $1\\,\\text{amu}=1.66\\times10^{-27}\\,\\text{kg}$, $h=6.6\\times10^{-34}\\,\\text{J s}$, and $c=3\\times10^8\\,\\text{m/s}$.",
+            "hi": "$15.348\\,\\text{amu}$ द्रव्यमान वाले कण को चार $\\alpha$-कणों में तोड़ने के लिए आवश्यक न्यूनतम फोटॉन आवृत्ति ज्ञात कीजिए। दिया है: हीलियम नाभिक का द्रव्यमान $=4.002\\,\\text{amu}$, $1\\,\\text{amu}=1.66\\times10^{-27}\\,\\text{kg}$, $h=6.6\\times10^{-34}\\,\\text{J s}$ तथा $c=3\\times10^8\\,\\text{m/s}$।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$9\\times10^{19}$",
+                "hi": "$9\\times10^{19}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$9\\times10^{20}$",
+                "hi": "$9\\times10^{20}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$14.94\\times10^{20}$",
+                "hi": "$14.94\\times10^{20}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$14.94\\times10^{19}$",
+                "hi": "$14.94\\times10^{19}$"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-phy-37",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-kinetic-theory-gases",
+          "chapter": {
+            "en": "Kinetic Theory of Gases",
+            "hi": "गैसों का अणुगति सिद्धांत"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "A cylindrical tube $AB$ of length $l$, closed at both ends, contains one mole of an ideal gas of molecular weight $M$. It rotates in a horizontal plane with angular velocity $\\omega$ about an axis perpendicular to $AB$ through end $A$. The temperature is uniform. If the pressures at $A$ and $B$ are $P_A$ and $P_B$, respectively, choose the correct relation.",
+            "hi": "लंबाई $l$ की बेलनाकार नली $AB$ दोनों सिरों से बंद है और इसमें आणविक द्रव्यमान $M$ वाली आदर्श गैस का एक मोल है। नली क्षैतिज तल में, सिरे $A$ से गुजरने वाली तथा $AB$ के लंबवत अक्ष के परितः कोणीय वेग $\\omega$ से घूमती है। तापमान सर्वत्र समान है। सिरों $A$ तथा $B$ पर दाब क्रमशः $P_A$ और $P_B$ हों, तो सही संबंध चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$P_B=P_Ae^{M\\omega^2l^2/(2RT)}$",
+                "hi": "$P_B=P_Ae^{M\\omega^2l^2/(2RT)}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$P_B=P_A$",
+                "hi": "$P_B=P_A$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$P_B=P_Ae^{M\\omega^2l^2/(3RT)}$",
+                "hi": "$P_B=P_Ae^{M\\omega^2l^2/(3RT)}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$P_B=P_Ae^{M\\omega^2l^2/(RT)}$",
+                "hi": "$P_B=P_Ae^{M\\omega^2l^2/(RT)}$"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-phy-38",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-thermal-properties",
+          "chapter": {
+            "en": "Thermal Properties of Matter",
+            "hi": "ऊष्मीय गुण"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Rods x and y of equal dimensions but different materials form the network shown on page 6: A-B is rod x; B-C and C-E are rods y; B-D and D-E are rods x; E-F is rod y. The end points A and F are maintained at 100°C and 40°C. The thermal conductivity of rod x is three times that of rod y. Find the approximate temperatures at junctions B and E.",
+            "hi": "समान विमाओं लेकिन भिन्न पदार्थों की छड़ें पृष्ठ 6 पर दर्शाए गए नेटवर्क में जुड़ी हैं: A-B छड़ x है; B-C तथा C-E छड़ें y हैं; B-D तथा D-E छड़ें x हैं; E-F छड़ y है। सिरों A तथा F का तापमान क्रमशः 100°C और 40°C रखा गया है। छड़ x की ऊष्मीय चालकता, छड़ y की चालकता की तीन गुनी है। संधि बिंदुओं B तथा E के लगभग तापमान ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "89°C and 73°C, respectively",
+                "hi": "क्रमशः 89°C तथा 73°C"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "80°C and 60°C, respectively",
+                "hi": "क्रमशः 80°C तथा 60°C"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "80°C and 70°C, respectively",
+                "hi": "क्रमशः 80°C तथा 70°C"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "60°C and 45°C, respectively",
+                "hi": "क्रमशः 60°C तथा 45°C"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-phy-39",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-ray-optics",
+          "chapter": {
+            "en": "Ray Optics",
+            "hi": "किरण प्रकाशिकी"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "A thin convex lens of focal length $5\\,\\text{cm}$ and a thin concave lens of focal length $4\\,\\text{cm}$ are combined without a gap. The magnification is $m_1$ when an object is placed $10\\,\\text{cm}$ before the convex lens. Keeping the object and convex lens fixed, the concave lens is moved $1\\,\\text{cm}$ away, creating a gap. If the new magnification is $m_2$, find $|m_1/m_2|$.",
+            "hi": "$5\\,\\text{cm}$ फोकस दूरी वाला पतला उत्तल लेंस तथा $4\\,\\text{cm}$ फोकस दूरी वाला पतला अवतल लेंस बिना अंतराल के संयुक्त हैं। उत्तल लेंस से $10\\,\\text{cm}$ पहले वस्तु रखने पर आवर्धन $m_1$ है। वस्तु तथा उत्तल लेंस को स्थिर रखकर अवतल लेंस को $1\\,\\text{cm}$ दूर हटाया जाता है। नया आवर्धन $m_2$ हो, तो $|m_1/m_2|$ ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$\\dfrac59$",
+                "hi": "$\\dfrac59$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$\\dfrac5{27}$",
+                "hi": "$\\dfrac5{27}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$\\dfrac32$",
+                "hi": "$\\dfrac32$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$\\dfrac{25}{27}$",
+                "hi": "$\\dfrac{25}{27}$"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-phy-40",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-ray-optics",
+          "chapter": {
+            "en": "Ray Optics",
+            "hi": "किरण प्रकाशिकी"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "An equilateral prism has refractive index $\\sqrt2$. A ray is incident on one face. If the emergent ray grazes the other face, the angle of refraction at the incident face is closest to:",
+            "hi": "एक समबाहु प्रिज्म का अपवर्तनांक $\\sqrt2$ है। एक किरण इसके एक फलक पर आपतित होती है। यदि निर्गत किरण दूसरे फलक के साथ-साथ चलती है, तो आपतित फलक पर अपवर्तन कोण लगभग कितना होगा?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "15°",
+                "hi": "15°"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "20°",
+                "hi": "20°"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "40°",
+                "hi": "40°"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "30°",
+                "hi": "30°"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-phy-41",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-thermodynamics",
+          "chapter": {
+            "en": "Thermodynamics",
+            "hi": "ऊष्मागतिकी"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "The volume of an ideal gas increases eight times and its temperature becomes one-fourth of its initial value in a reversible process with no heat exchange ($\\Delta Q=0$). Identify the gas: CO$_2$, O$_2$, NH$_3$, or He.",
+            "hi": "एक उत्क्रमणीय प्रक्रम में आदर्श गैस का आयतन आठ गुना हो जाता है तथा तापमान प्रारंभिक तापमान का एक-चौथाई हो जाता है। इस प्रक्रम में ऊष्मा का आदान-प्रदान नहीं होता ($\\Delta Q=0$)। गैस की पहचान कीजिए: CO$_2$, O$_2$, NH$_3$ अथवा He।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "CO$_2$",
+                "hi": "CO$_2$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "O$_2$",
+                "hi": "O$_2$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "NH$_3$",
+                "hi": "NH$_3$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "He",
+                "hi": "He"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-phy-42",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-electrostatics",
+          "chapter": {
+            "en": "Electrostatics",
+            "hi": "स्थिरवैद्युतिकी"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "The electric field is $\\vec E=Ax\\hat i+By\\hat j$, where $A=10\\,\\text{V/m}^2$ and $B=5\\,\\text{V/m}^2$. If the electric potential at $(10,20)$ is $500\\,\\text V$, find the potential at the origin.",
+            "hi": "विद्युत क्षेत्र $\\vec E=Ax\\hat i+By\\hat j$ है, जहाँ $A=10\\,\\text{V/m}^2$ तथा $B=5\\,\\text{V/m}^2$ हैं। यदि बिंदु $(10,20)$ पर विद्युत विभव $500\\,\\text V$ है, तो मूलबिंदु पर विभव ज्ञात कीजिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "1000 V",
+                "hi": "1000 V"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "500 V",
+                "hi": "500 V"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "2000 V",
+                "hi": "2000 V"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "0 V",
+                "hi": "0 V"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-phy-43",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-electrostatics",
+          "chapter": {
+            "en": "Electrostatics",
+            "hi": "स्थिरवैद्युतिकी"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "A simple pendulum has a bob of mass $m$ and charge $q$. A uniform horizontal electric field $E$ is applied. What is the string tension when the pendulum reaches equilibrium? ($g$ is acceleration due to gravity.)",
+            "hi": "एक सरल लोलक के गोलक का द्रव्यमान $m$ तथा आवेश $q$ है। उस पर समान क्षैतिज विद्युत क्षेत्र $E$ लगाया जाता है। संतुलन अवस्था प्राप्त करने पर डोरी में तनाव कितना होगा? ($g$ गुरुत्वीय त्वरण है।)"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$mg-qE$",
+                "hi": "$mg-qE$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$mg+qE$",
+                "hi": "$mg+qE$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$\\sqrt{m^2g^2+q^2E^2}$",
+                "hi": "$\\sqrt{m^2g^2+q^2E^2}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$\\sqrt{m^2g^2-q^2E^2}$",
+                "hi": "$\\sqrt{m^2g^2-q^2E^2}$"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-phy-44",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-units-dimensions",
+          "chapter": {
+            "en": "Units and Dimensions",
+            "hi": "मात्रक एवं विमाएँ"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Match List I with List II: (A) spring constant; (B) thermal conductivity; (C) Boltzmann constant; (D) inductive reactance. List II dimensions: (I) $ML^2T^{-2}K^{-1}$; (II) $ML^0T^{-2}$; (III) $ML^2T^{-3}A^{-2}$; (IV) $MLT^{-3}K^{-1}$.",
+            "hi": "सूची I का सूची II से मिलान कीजिए: (A) स्प्रिंग नियतांक; (B) ऊष्मीय चालकता; (C) बोल्ट्ज़मान नियतांक; (D) प्रेरकीय प्रतिघात। सूची II की विमाएँ हैं: (I) $ML^2T^{-2}K^{-1}$; (II) $ML^0T^{-2}$; (III) $ML^2T^{-3}A^{-2}$; (IV) $MLT^{-3}K^{-1}$।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "A-II, B-I, C-IV, D-III",
+                "hi": "A-II, B-I, C-IV, D-III"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "A-I, B-IV, C-II, D-III",
+                "hi": "A-I, B-IV, C-II, D-III"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "A-III, B-II, C-IV, D-I",
+                "hi": "A-III, B-II, C-IV, D-I"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "A-II, B-IV, C-I, D-III",
+                "hi": "A-II, B-IV, C-I, D-III"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-phy-45",
+          "subject": "physics",
+          "type": "mcq",
+          "chapterId": "phy-electromagnetic-induction",
+          "chapter": {
+            "en": "Electromagnetic Induction",
+            "hi": "विद्युतचुंबकीय प्रेरण"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Three identical coils $C_1,C_2,C_3$ share a common axis, with $C_2$ exactly midway. Coil $C_1$ carries current $I$ anticlockwise and $C_3$ carries current $I$ clockwise. An induced current in $C_2$ is clockwise when:",
+            "hi": "तीन समान कुंडलियाँ $C_1,C_2,C_3$ एक ही अक्ष पर स्थित हैं तथा $C_2$ ठीक मध्य में है। कुंडली $C_1$ में धारा $I$ वामावर्त तथा $C_3$ में धारा $I$ दक्षिणावर्त है। $C_2$ में प्रेरित धारा दक्षिणावर्त कब होगी?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "C1 and C3 move with equal speeds away from C2",
+                "hi": "C1 तथा C3, C2 से समान चाल से दूर जाएँ"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "C1 moves towards C2 and C3 moves away from C2",
+                "hi": "C1, C2 की ओर तथा C3, C2 से दूर जाए"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "C1 moves away from C2 and C3 moves towards C2",
+                "hi": "C1, C2 से दूर तथा C3, C2 की ओर जाए"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "C1 and C3 move with equal speeds towards C2",
+                "hi": "C1 तथा C3, C2 की ओर समान चाल से जाएँ"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-phy-46",
+          "subject": "physics",
+          "type": "numerical",
+          "chapterId": "phy-sound-waves",
+          "chapter": {
+            "en": "Sound Waves",
+            "hi": "ध्वनि तरंगें"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Two loudspeakers $L_1$ and $L_2$ are separated by $10\\,\\text m$ and emit sound of the same frequency and constant amplitude. A recorder starts at point $A$, equidistant from both speakers, and moves $25\\,\\text m$ along line $AB$. During this motion the signal undergoes 10 cycles of minima and maxima. Find the frequency in Hz. Speed of sound is $324\\,\\text{m/s}$ and $\\sqrt5=2.23$. (In the figure, $A$ is $40\\,\\text m$ horizontally from the speaker line.)",
+            "hi": "दो लाउडस्पीकर $L_1$ तथा $L_2$ के बीच दूरी $10\\,\\text m$ है और वे समान आवृत्ति तथा स्थिर आयाम की ध्वनि उत्पन्न करते हैं। रिकॉर्डर प्रारंभ में बिंदु $A$ पर है, जो दोनों स्पीकरों से समान दूरी पर है, और रेखा $AB$ के अनुदिश $25\\,\\text m$ चलता है। इस गति के दौरान संकेत में न्यूनतम तथा अधिकतम के 10 चक्र प्राप्त होते हैं। आवृत्ति Hz में ज्ञात कीजिए। ध्वनि की चाल $324\\,\\text{m/s}$ तथा $\\sqrt5=2.23$ है। चित्र में $A$, स्पीकरों की रेखा से क्षैतिज रूप से $40\\,\\text m$ दूर है।"
+          },
+          "correctNumeric": 600
+        },
+        {
+          "id": "j22-phy-47",
+          "subject": "physics",
+          "type": "numerical",
+          "chapterId": "phy-electromagnetic-waves",
+          "chapter": {
+            "en": "Electromagnetic Waves",
+            "hi": "विद्युतचुंबकीय तरंगें"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "The electric field of a plane electromagnetic wave in an unknown non-magnetic medium is $E_y=20\\sin(3\\times10^6x-4.5\\times10^{14}t)\\,\\text{V/m}$. Find the dielectric constant of the medium. The speed of light in vacuum is $3\\times10^8\\,\\text{m/s}$.",
+            "hi": "अज्ञात गैर-चुंबकीय माध्यम में समतल विद्युतचुंबकीय तरंग का विद्युत क्षेत्र $E_y=20\\sin(3\\times10^6x-4.5\\times10^{14}t)\\,\\text{V/m}$ है। माध्यम का परावैद्युतांक ज्ञात कीजिए। निर्वात में प्रकाश की चाल $3\\times10^8\\,\\text{m/s}$ है।"
+          },
+          "correctNumeric": 4
+        },
+        {
+          "id": "j22-phy-48",
+          "subject": "physics",
+          "type": "numerical",
+          "chapterId": "phy-ray-optics",
+          "chapter": {
+            "en": "Ray Optics",
+            "hi": "किरण प्रकाशिकी"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "A parallel beam of light travelling in air ($n=1.0$) is incident on a convex spherical glass surface of radius of curvature $50\\,\\text{cm}$. The refractive index of glass is $1.5$. The refracted rays converge at a point a distance $x$ cm from the centre of curvature. Find $x$.",
+            "hi": "वायु ($n=1.0$) में चलती समानांतर प्रकाश किरण-पुंज, $50\\,\\text{cm}$ वक्रता त्रिज्या वाली उत्तल गोलाकार काँच की सतह पर आपतित होती है। काँच का अपवर्तनांक $1.5$ है। अपवर्तित किरणें वक्रता केंद्र से $x$ cm दूरी पर एक बिंदु पर मिलती हैं। $x$ ज्ञात कीजिए।"
+          },
+          "correctNumeric": 100
+        },
+        {
+          "id": "j22-phy-49",
+          "subject": "physics",
+          "type": "numerical",
+          "chapterId": "phy-rotational-motion",
+          "chapter": {
+            "en": "Rotational Motion",
+            "hi": "घूर्णन गति"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Two circular discs of the same material have radii $R_1,R_2$ and thicknesses $T_1,T_2$. Their moments of inertia about their central axes are equal. If $R_1/R_2=2$ and $T_1/T_2=1/\\alpha$, find $\\alpha$.",
+            "hi": "एक ही पदार्थ की दो वृत्ताकार डिस्कों की त्रिज्याएँ $R_1,R_2$ तथा मोटाइयाँ $T_1,T_2$ हैं। उनके केंद्रीय अक्षों के परितः जड़त्व आघूर्ण समान हैं। यदि $R_1/R_2=2$ तथा $T_1/T_2=1/\\alpha$ है, तो $\\alpha$ ज्ञात कीजिए।"
+          },
+          "correctNumeric": 16
+        },
+        {
+          "id": "j22-phy-50",
+          "subject": "physics",
+          "type": "numerical",
+          "chapterId": "phy-electromagnetism",
+          "chapter": {
+            "en": "Electromagnetism",
+            "hi": "विद्युतचुंबकत्व"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "A coil of $10^4$ turns has inductance $10\\,\\text{mH}$ and is connected to a $10\\,\\text V$ DC source with internal resistance $10\\,\\Omega$. When the current reaches $1/e$ of its maximum value, the energy density in the inductor is $\\alpha\\pi\\times\\dfrac{1}{e^2}\\,\\text{J/m}^3$. Find $\\alpha$. Take $\\mu_0=4\\pi\\times10^{-7}\\,\\text{T m/A}$.",
+            "hi": "$10^4$ फेरों वाली एक कुंडली का प्रेरकत्व $10\\,\\text{mH}$ है और इसे $10\\,\\text V$ के DC स्रोत से जोड़ा गया है, जिसका आंतरिक प्रतिरोध $10\\,\\Omega$ है। जब धारा अपने अधिकतम मान की $1/e$ हो जाती है, तब प्रेरक में ऊर्जा घनत्व $\\alpha\\pi\\times\\dfrac{1}{e^2}\\,\\text{J/m}^3$ है। $\\alpha$ ज्ञात कीजिए। $\\mu_0=4\\pi\\times10^{-7}\\,\\text{T m/A}$ लें।"
+          },
+          "correctNumeric": 20
+        },
+        {
+          "id": "j22-chem-51",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-coordination-compounds",
+          "chapter": {
+            "en": "Coordination Chemistry and d-Block",
+            "hi": "उपसहसंयोजन रसायन एवं d-ब्लॉक"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "The transition-metal ions $Mn^{3+},Cr^{3+},Fe^{3+}$ and $Co^{3+}$ all form low-spin octahedral complexes. Choose the correct decreasing order of the number of unpaired electrons in their $d$ orbitals.",
+            "hi": "संक्रमण धातु आयन $Mn^{3+},Cr^{3+},Fe^{3+}$ तथा $Co^{3+}$ सभी निम्न-चक्रण अष्टफलकीय संकुल बनाते हैं। इनके $d$ कक्षकों में अयुग्मित इलेक्ट्रॉनों की संख्या का सही घटता क्रम चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$Cr^{3+}>Fe^{3+}>Co^{3+}>Mn^{3+}$",
+                "hi": "$Cr^{3+}>Fe^{3+}>Co^{3+}>Mn^{3+}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$Mn^{3+}>Fe^{3+}>Co^{3+}>Cr^{3+}$",
+                "hi": "$Mn^{3+}>Fe^{3+}>Co^{3+}>Cr^{3+}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$Fe^{3+}>Co^{3+}>Mn^{3+}>Cr^{3+}$",
+                "hi": "$Fe^{3+}>Co^{3+}>Mn^{3+}>Cr^{3+}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$Cr^{3+}>Mn^{3+}>Fe^{3+}>Co^{3+}$",
+                "hi": "$Cr^{3+}>Mn^{3+}>Fe^{3+}>Co^{3+}$"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-chem-52",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-chemical-bonding",
+          "chapter": {
+            "en": "Chemical Bonding",
+            "hi": "रासायनिक आबंधन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Find the formal charges on atoms marked (1) to (4), respectively, in the Lewis representation of $HNO_3$ shown on page 9. The labels correspond to the hydroxyl oxygen, nitrogen, double-bonded oxygen, and singly bonded terminal oxygen, respectively.",
+            "hi": "पृष्ठ 9 पर दर्शाए गए $HNO_3$ के लुईस निरूपण में (1) से (4) तक चिह्नित परमाणुओं पर क्रमशः औपचारिक आवेश ज्ञात कीजिए। ये चिह्न क्रमशः हाइड्रॉक्सिल ऑक्सीजन, नाइट्रोजन, द्विबंधित ऑक्सीजन तथा एकल बंधित अंतिम ऑक्सीजन को दर्शाते हैं।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "+1, 0, 0, -1",
+                "hi": "+1, 0, 0, -1"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "0, -1, 0, +1",
+                "hi": "0, -1, 0, +1"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "0, +1, 0, -1",
+                "hi": "0, +1, 0, -1"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "0, 0, -1, +1",
+                "hi": "0, 0, -1, +1"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-chem-53",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-organic-reactions",
+          "chapter": {
+            "en": "Organic Chemistry: Phenols",
+            "hi": "कार्बनिक रसायन: फीनॉल"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Consider two statements. I. Phenol treated with $CHCl_3$/aqueous KOH under reflux, followed by acidification, gives $p$-hydroxybenzaldehyde as the major product and $o$-hydroxybenzaldehyde as the minor product. II. The mixture of $p$- and $o$-hydroxybenzaldehyde can be easily separated by steam distillation. Choose the correct statement combination.",
+            "hi": "दो कथनों पर विचार कीजिए। I. फीनॉल को $CHCl_3$/जलीय KOH के साथ रिफ्लक्स करके अम्लीकरण करने पर $p$-हाइड्रॉक्सी बेंज़ैल्डिहाइड मुख्य उत्पाद तथा $o$-हाइड्रॉक्सी बेंज़ैल्डिहाइड गौण उत्पाद बनता है। II. $p$- तथा $o$-हाइड्रॉक्सी बेंज़ैल्डिहाइड के मिश्रण को भाप आसवन द्वारा आसानी से अलग किया जा सकता है। सही कथन-संयोजन चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "Both Statement I and Statement II are false",
+                "hi": "कथन I तथा कथन II दोनों असत्य हैं"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "Statement I is true but Statement II is false",
+                "hi": "कथन I सत्य है, परंतु कथन II असत्य है"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "Both Statement I and Statement II are true",
+                "hi": "कथन I तथा कथन II दोनों सत्य हैं"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "Statement I is false but Statement II is true",
+                "hi": "कथन I असत्य है, परंतु कथन II सत्य है"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-chem-54",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-atomic-structure",
+          "chapter": {
+            "en": "Atomic Structure",
+            "hi": "परमाणु संरचना"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Find the energy required per mole to excite electrons of hydrogen atoms from the first Bohr orbit to the second Bohr orbit. Given the hydrogen Rydberg energy $R_H=2.18\\times10^{-11}$ erg.",
+            "hi": "हाइड्रोजन परमाणु के इलेक्ट्रॉनों को प्रथम बोहर कक्षा से द्वितीय बोहर कक्षा में उत्तेजित करने के लिए प्रति मोल आवश्यक ऊर्जा ज्ञात कीजिए। हाइड्रोजन की राइडबर्ग ऊर्जा $R_H=2.18\\times10^{-11}$ erg दी गई है।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$1.635\\times10^{-18}\\,\\text{J mol}^{-1}$",
+                "hi": "$1.635\\times10^{-18}\\,\\text{J mol}^{-1}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$9.835\\times10^5\\,\\text{J mol}^{-1}$",
+                "hi": "$9.835\\times10^5\\,\\text{J mol}^{-1}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$9.835\\times10^{12}\\,\\text{J mol}^{-1}$",
+                "hi": "$9.835\\times10^{12}\\,\\text{J mol}^{-1}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$1.635\\times10^{-11}\\,\\text{J mol}^{-1}$",
+                "hi": "$1.635\\times10^{-11}\\,\\text{J mol}^{-1}$"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-chem-55",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-p-block-elements",
+          "chapter": {
+            "en": "p-Block Elements",
+            "hi": "p-ब्लॉक तत्व"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "A p-block element $E$ and hydrogen form a binary cation $(EH_x)^+$. Its hydride $EH_3$ gives a precipitate of basic mercury(II) amido-iodide with alkaline $K_2HgI_4$ (Nessler reagent). Which is the first ionisation enthalpy of element $E$? Options correspond to the first element of groups 13, 14, 15 and 16.",
+            "hi": "p-ब्लॉक तत्व $E$ तथा हाइड्रोजन एक द्विआधारी धनायन $(EH_x)^+$ बनाते हैं। इसका हाइड्राइड $EH_3$, क्षारीय $K_2HgI_4$ (नेस्लर अभिकर्मक) के साथ मूल मरकरी(II) एमिडो-आयोडाइड का अवक्षेप देता है। तत्व $E$ की प्रथम आयनन एन्थैल्पी कौन-सी है? विकल्प समूह 13, 14, 15 तथा 16 के प्रथम तत्वों के मान हैं।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "1312 kJ mol$^{-1}$",
+                "hi": "1312 kJ mol$^{-1}$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "1086 kJ mol$^{-1}$",
+                "hi": "1086 kJ mol$^{-1}$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "1402 kJ mol$^{-1}$",
+                "hi": "1402 kJ mol$^{-1}$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "801 kJ mol$^{-1}$",
+                "hi": "801 kJ mol$^{-1}$"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-chem-56",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-stoichiometry",
+          "chapter": {
+            "en": "Stoichiometry",
+            "hi": "रासायनिक मात्रात्मकता"
+          },
+          "difficulty": "easy",
+          "prompt": {
+            "en": "For the reaction $2Al(s)+6HCl(aq)\\rightarrow2Al^{3+}(aq)+6Cl^-(aq)+3H_2(g)$, choose the correct statement.",
+            "hi": "अभिक्रिया $2Al(s)+6HCl(aq)\\rightarrow2Al^{3+}(aq)+6Cl^-(aq)+3H_2(g)$ के लिए सही कथन चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$11.2\\,L$ of $H_2$ at STP is produced per mole of HCl consumed.",
+                "hi": "HCl के प्रति मोल उपभोग पर STP पर $11.2\\,L$ $H_2$ बनती है।"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$67.2\\,L$ of $H_2$ at STP is produced per mole of Al reacted.",
+                "hi": "Al के प्रति मोल अभिक्रिया करने पर STP पर $67.2\\,L$ $H_2$ बनती है।"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$12\\,L$ of aqueous HCl is consumed for every $6\\,L$ of $H_2$ produced.",
+                "hi": "$H_2$ के प्रत्येक $6\\,L$ बनने पर जलीय HCl के $12\\,L$ उपभोग होते हैं।"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$33.6\\,L$ of $H_2$ is produced per mole of Al regardless of temperature and pressure.",
+                "hi": "ताप तथा दाब की परवाह किए बिना Al के प्रति मोल पर $33.6\\,L$ $H_2$ बनती है।"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-chem-57",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-solutions",
+          "chapter": {
+            "en": "Solutions",
+            "hi": "विलयन"
+          },
+          "difficulty": "easy",
+          "prompt": {
+            "en": "For $CO_2(g)$ dissolved in water in a closed container at $25^\\circ C$, which plot represents $\\log$ of the partial pressure of $CO_2$ in the vapour phase (y-axis) versus $\\log$ of the mole fraction of $CO_2$ in water (x-axis)? The four source-figure choices are: (1) decreasing straight line; (2) increasing line through the origin; (3) increasing straight line with a positive y-intercept; (4) horizontal line.",
+            "hi": "$25^\\circ C$ पर बंद पात्र में जल में घुली $CO_2(g)$ के लिए कौन-सा आलेख वाष्प अवस्था में $CO_2$ के आंशिक दाब के $\\log$ (y-अक्ष) तथा जल में $CO_2$ के मोल-अंश के $\\log$ (x-अक्ष) के बीच संबंध दर्शाता है? मूल चित्र के चार विकल्प हैं: (1) घटती हुई सीधी रेखा; (2) मूलबिंदु से गुजरती बढ़ती रेखा; (3) धनात्मक y-अवरोध वाली बढ़ती सीधी रेखा; (4) क्षैतिज रेखा।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "Graph 1: decreasing straight line",
+                "hi": "आलेख 1: घटती हुई सीधी रेखा"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "Graph 2: increasing line through the origin",
+                "hi": "आलेख 2: मूलबिंदु से गुजरती बढ़ती रेखा"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "Graph 3: increasing line with positive y-intercept",
+                "hi": "आलेख 3: धनात्मक y-अवरोध वाली बढ़ती रेखा"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "Graph 4: horizontal line",
+                "hi": "आलेख 4: क्षैतिज रेखा"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-chem-58",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-coordination-compounds",
+          "chapter": {
+            "en": "Coordination Chemistry",
+            "hi": "उपसहसंयोजन रसायन"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "A first-row transition metal $M$ does not liberate $H_2$ from dilute HCl. A $0.1\\,\\text{mol}$ aqueous solution of $MSO_4$ is treated with excess aqueous KCN, followed by passing $H_2S(g)$ through the solution. How many moles of metal sulphide $MS$ are formed?",
+            "hi": "प्रथम संक्रमण श्रेणी की धातु $M$, तनु HCl से $H_2$ मुक्त नहीं करती। $MSO_4$ के $0.1\\,\\text{mol}$ जलीय विलयन को आधिक्य जलीय KCN से उपचारित करके उसमें $H_2S(g)$ प्रवाहित की जाती है। बनने वाले धातु सल्फाइड $MS$ के मोलों की संख्या कितनी है?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "2 mol",
+                "hi": "2 mol"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "1 mol",
+                "hi": "1 mol"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "3 mol",
+                "hi": "3 mol"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "0 mol",
+                "hi": "0 mol"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-chem-59",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-organic-chemistry",
+          "chapter": {
+            "en": "Organic Chemistry: Nucleophilic Substitution",
+            "hi": "कार्बनिक रसायन: नाभिकस्नेही प्रतिस्थापन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Choose the correct order of reactivity of $CH_3Br$ in methanol with the nucleophiles $F^-$, $I^-$, $C_2H_5O^-$ and $C_6H_5O^-$.",
+            "hi": "मेथेनॉल में नाभिकस्नेही $F^-$, $I^-$, $C_2H_5O^-$ तथा $C_6H_5O^-$ के साथ $CH_3Br$ की अभिक्रियाशीलता का सही क्रम चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "$I^->C_6H_5O^->F^->C_2H_5O^-$",
+                "hi": "$I^->C_6H_5O^->F^->C_2H_5O^-$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$I^->C_2H_5O^->C_6H_5O^->F^-$",
+                "hi": "$I^->C_2H_5O^->C_6H_5O^->F^-$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$I^->C_2H_5O^->F^->C_6H_5O^-$",
+                "hi": "$I^->C_2H_5O^->F^->C_6H_5O^-$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "$I^->F^->C_6H_5O^->C_2H_5O^-$",
+                "hi": "$I^->F^->C_6H_5O^->C_2H_5O^-$"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-chem-60",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-thermodynamics",
+          "chapter": {
+            "en": "Thermodynamics",
+            "hi": "ऊष्मागतिकी"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Match List I with the magnitude in kJ in List II: (A) reversible isothermal expansion of 2 mol ideal gas from $2\\,dm^3$ to $20\\,dm^3$ at 300 K; (B) irreversible isothermal expansion of 1 mol ideal gas from $1\\,m^3$ to $3\\,m^3$ against constant pressure 3 kPa; (C) change in internal energy during adiabatic expansion of 1 mol ideal gas with temperature change 320 K and $C_V=\\frac32R$; (D) change in enthalpy at constant pressure for 1 mol ideal gas with temperature change 337 K and $C_P=\\frac52R$. List II: (I) 4, (II) 11.5, (III) 6, (IV) 7.",
+            "hi": "सूची I का सूची II में दिए गए kJ परिमाण से मिलान कीजिए: (A) 300 K पर 2 mol आदर्श गैस का $2\\,dm^3$ से $20\\,dm^3$ तक उत्क्रमणीय समतापी प्रसार; (B) 3 kPa स्थिर दाब के विरुद्ध 1 mol आदर्श गैस का $1\\,m^3$ से $3\\,m^3$ तक अनुत्क्रमणीय समतापी प्रसार; (C) 1 mol आदर्श गैस के रुद्धोष्म प्रसार में 320 K ताप परिवर्तन तथा $C_V=\\frac32R$ के लिए आंतरिक ऊर्जा में परिवर्तन; (D) 1 mol आदर्श गैस के स्थिर दाब पर 337 K ताप परिवर्तन तथा $C_P=\\frac52R$ के लिए एन्थैल्पी में परिवर्तन। सूची II: (I) 4, (II) 11.5, (III) 6, (IV) 7।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "A-III, B-II, C-IV, D-I",
+                "hi": "A-III, B-II, C-IV, D-I"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "A-II, B-III, C-I, D-IV",
+                "hi": "A-II, B-III, C-I, D-IV"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "A-I, B-II, C-III, D-IV",
+                "hi": "A-I, B-II, C-III, D-IV"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "A-II, B-I, C-III, D-IV",
+                "hi": "A-II, B-I, C-III, D-IV"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-chem-61",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-aromatic-compounds",
+          "chapter": {
+            "en": "Aromatic Compounds",
+            "hi": "ऐरोमैटिक यौगिक"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Consider two statements. I. Nitration of benzene gives nitrobenzene, which on further treatment with $CH_3COCl/AlCl_3$ gives the meta-acetyl nitrobenzene product depicted on page 11. II. The $-NO_2$ group is meta-directing and deactivating. Choose the correct option.",
+            "hi": "दो कथनों पर विचार कीजिए। I. बेंजीन के नाइट्रेशन से नाइट्रोबेंजीन बनता है, जो आगे $CH_3COCl/AlCl_3$ से उपचारित करने पर पृष्ठ 11 पर दर्शाया गया मेटा-ऐसिटाइल नाइट्रोबेंजीन उत्पाद देता है। II. $-NO_2$ समूह मेटा-निर्देशक तथा निष्क्रियकारी समूह है। सही विकल्प चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "Statement I is correct but Statement II is incorrect",
+                "hi": "कथन I सही है, परंतु कथन II गलत है"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "Both Statement I and Statement II are correct",
+                "hi": "कथन I तथा कथन II दोनों सही हैं"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "Statement I is incorrect but Statement II is correct",
+                "hi": "कथन I गलत है, परंतु कथन II सही है"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "Both Statement I and Statement II are incorrect",
+                "hi": "कथन I तथा कथन II दोनों गलत हैं"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-chem-62",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-chemical-kinetics",
+          "chapter": {
+            "en": "Chemical Kinetics",
+            "hi": "रासायनिक बलगतिकी"
+          },
+          "difficulty": "easy",
+          "prompt": {
+            "en": "Reaction $A\\rightarrow$ product is first order. Three experiments are performed under similar conditions: Run 1: 100 mL of 10 M reactant A; Run 2: 200 mL of 10 M reactant A; Run 3: 100 mL of 10 M A plus 100 mL water. Choose the correct order of reaction rates.",
+            "hi": "अभिक्रिया $A\\rightarrow$ उत्पाद प्रथम कोटि की है। समान परिस्थितियों में तीन प्रयोग किए गए: रन 1: A के 10 M विलयन के 100 mL; रन 2: A के 10 M विलयन के 200 mL; रन 3: A के 10 M विलयन के 100 mL में 100 mL जल मिलाया गया। अभिक्रिया की दरों का सही क्रम चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "Run 1 = Run 2 = Run 3",
+                "hi": "रन 1 = रन 2 = रन 3"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "Run 3 < Run 1 = Run 2",
+                "hi": "रन 3 < रन 1 = रन 2"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "Run 3 < Run 1 < Run 2",
+                "hi": "रन 3 < रन 1 < रन 2"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "Run 1 < Run 2 < Run 3",
+                "hi": "रन 1 < रन 2 < रन 3"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-chem-63",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-carbonyl-compounds",
+          "chapter": {
+            "en": "Aldehydes and Ketones",
+            "hi": "ऐल्डिहाइड एवं कीटोन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Match List I (reagents) with List II (reaction names): (A) $NH_2NH_2,KOH$; (B) $Ag(NH_3)_2OH$; (C) aqueous $CuSO_4$, sodium potassium tartrate and KOH; (D) $Zn-Hg,HCl$. List II: (I) Tollens test; (II) Clemmensen reduction; (III) Wolff-Kishner reduction; (IV) Fehling test.",
+            "hi": "सूची I (अभिकर्मकों) का सूची II (अभिक्रिया के नाम) से मिलान कीजिए: (A) $NH_2NH_2,KOH$; (B) $Ag(NH_3)_2OH$; (C) जलीय $CuSO_4$, सोडियम-पोटैशियम टार्ट्रेट तथा KOH; (D) $Zn-Hg,HCl$। सूची II: (I) टॉलेन्स परीक्षण; (II) क्लेमेंसन अपचयन; (III) वोल्फ-किश्नर अपचयन; (IV) फेलिंग परीक्षण।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "A-III, B-I, C-IV, D-II",
+                "hi": "A-III, B-I, C-IV, D-II"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "A-II, B-I, C-IV, D-III",
+                "hi": "A-II, B-I, C-IV, D-III"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "A-IV, B-III, C-II, D-I",
+                "hi": "A-IV, B-III, C-II, D-I"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "A-III, B-IV, C-I, D-II",
+                "hi": "A-III, B-IV, C-I, D-II"
+              }
+            }
+          ],
+          "correctOptionId": "A"
+        },
+        {
+          "id": "j22-chem-64",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-p-block-elements",
+          "chapter": {
+            "en": "p-Block Elements",
+            "hi": "p-ब्लॉक तत्व"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Consider two statements. I. The halogen that forms the longest bond with hydrogen in HX has the smallest covalent radius in its group. II. The group 15 hydride $EH_3$ with the lowest boiling point among the corresponding hydrides has maximum covalency 4. Choose the correct option.",
+            "hi": "दो कथनों पर विचार कीजिए। I. HX में हाइड्रोजन के साथ सबसे लंबा बंध बनाने वाले हैलोजन की अपने समूह में सहसंयोजक त्रिज्या सबसे छोटी होती है। II. समूह 15 के हाइड्राइडों में सबसे कम क्वथनांक वाले हाइड्राइड $EH_3$ के तत्व की अधिकतम सहसंयोजकता 4 है। सही विकल्प चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "Both Statement I and Statement II are true",
+                "hi": "कथन I तथा कथन II दोनों सत्य हैं"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "Statement I is false but Statement II is true",
+                "hi": "कथन I असत्य है, परंतु कथन II सत्य है"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "Both Statement I and Statement II are false",
+                "hi": "कथन I तथा कथन II दोनों असत्य हैं"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "Statement I is true but Statement II is false",
+                "hi": "कथन I सत्य है, परंतु कथन II असत्य है"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-chem-65",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-biomolecules",
+          "chapter": {
+            "en": "Biomolecules",
+            "hi": "जैव-अणु"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Consider two statements. I. Sucrose is dextrorotatory, but its hydrolysis mixture is laevorotatory. II. The hydrolysis mixture is laevorotatory because the laevorotation of glucose is greater than the dextrorotation of fructose. Choose the correct option.",
+            "hi": "दो कथनों पर विचार कीजिए। I. सुक्रोज दक्षिण-घूर्णक है, परंतु इसके जल-अपघटन से प्राप्त मिश्रण वाम-घूर्णक होता है। II. जल-अपघटन मिश्रण वाम-घूर्णक होता है क्योंकि ग्लूकोज़ का वाम-घूर्णन, फ्रक्टोज़ के दक्षिण-घूर्णन से अधिक होता है। सही विकल्प चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "Statement I is false but Statement II is true",
+                "hi": "कथन I असत्य है, परंतु कथन II सत्य है"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "Both Statement I and Statement II are false",
+                "hi": "कथन I तथा कथन II दोनों असत्य हैं"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "Both Statement I and Statement II are true",
+                "hi": "कथन I तथा कथन II दोनों सत्य हैं"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "Statement I is true but Statement II is false",
+                "hi": "कथन I सत्य है, परंतु कथन II असत्य है"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-chem-66",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-organic-chemistry",
+          "chapter": {
+            "en": "Organic Chemistry: Amides and Aromatic Compounds",
+            "hi": "कार्बनिक रसायन: एमाइड एवं ऐरोमैटिक यौगिक"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Neutral organic compound A has molecular formula $C_8H_9ON$. A reacts with aqueous $Br_2/HO^-$ to give B, soluble in dilute acid. B reacts with aqueous $NaNO_2/HCl$ at $0-5^\\circ C$ to give C; C with $CuCN/NaCN$ gives D. Hydrolysis of D gives E, which is also obtained by hydrolysis of A. Oxidation of E with acidified $KMnO_4$ gives F, which contains two different types of hydrogen atoms. Identify A. The four structural choices shown on page 12 are: (1) N-methylbenzamide; (2) meta-methylbenzamide; (3) para-methylbenzamide; (4) ortho-methylbenzamide.",
+            "hi": "तटस्थ कार्बनिक यौगिक A का आणविक सूत्र $C_8H_9ON$ है। A की जलीय $Br_2/HO^-$ से अभिक्रिया पर B बनता है, जो तनु अम्ल में घुलनशील है। B की $0-5^\\circ C$ पर जलीय $NaNO_2/HCl$ से अभिक्रिया पर C बनता है; C की $CuCN/NaCN$ से अभिक्रिया पर D बनता है। D के जल-अपघटन से E प्राप्त होता है, जो A के जल-अपघटन से भी मिलता है। अम्लीकृत $KMnO_4$ से E के ऑक्सीकरण पर F बनता है, जिसमें हाइड्रोजन परमाणुओं के दो भिन्न प्रकार हैं। A की पहचान कीजिए। पृष्ठ 12 पर दिए चार संरचनात्मक विकल्प हैं: (1) N-मेथिलबेंज़ामाइड; (2) मेटा-मेथिलबेंज़ामाइड; (3) पैरा-मेथिलबेंज़ामाइड; (4) ऑर्थो-मेथिलबेंज़ामाइड।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "N-methylbenzamide",
+                "hi": "N-मेथिलबेंज़ामाइड"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "meta-methylbenzamide",
+                "hi": "मेटा-मेथिलबेंज़ामाइड"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "para-methylbenzamide",
+                "hi": "पैरा-मेथिलबेंज़ामाइड"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "ortho-methylbenzamide",
+                "hi": "ऑर्थो-मेथिलबेंज़ामाइड"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-chem-67",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-organic-mechanisms",
+          "chapter": {
+            "en": "Organic Reaction Mechanisms",
+            "hi": "कार्बनिक अभिक्रिया तंत्र"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Choose the correct increasing order of the rate of reaction of the four bromides (structures I-IV shown on page 13) with a nucleophile by the $S_N1$ mechanism. Structures I and II are rigid. Structure III is tert-butyl bromide; structure IV is triphenylmethyl bromide.",
+            "hi": "पृष्ठ 13 पर दर्शाए गए चार ब्रोमाइडों (संरचनाएँ I-IV) की नाभिकस्नेही के साथ $S_N1$ तंत्र द्वारा अभिक्रिया की दर का सही बढ़ता क्रम चुनिए। संरचनाएँ I तथा II कठोर हैं। संरचना III टर्ट-ब्यूटिल ब्रोमाइड तथा संरचना IV ट्राइफेनिलमेथिल ब्रोमाइड है।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "IV < III < II < I",
+                "hi": "IV < III < II < I"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "III < I < II < IV",
+                "hi": "III < I < II < IV"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "II < I < III < IV",
+                "hi": "II < I < III < IV"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "I < II < III < IV",
+                "hi": "I < II < III < IV"
+              }
+            }
+          ],
+          "correctOptionId": "C"
+        },
+        {
+          "id": "j22-chem-68",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-chemical-bonding",
+          "chapter": {
+            "en": "Chemical Bonding",
+            "hi": "रासायनिक आबंधन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Two p-block elements X and Y form fluorides of type $EF_3$. The fluoride $XF_3$ is a Lewis acid and $YF_3$ is a Lewis base. What are the hybridisations of the central atoms in $XF_3$ and $YF_3$, respectively?",
+            "hi": "दो p-ब्लॉक तत्व X तथा Y, $EF_3$ प्रकार के फ्लोराइड बनाते हैं। फ्लोराइड $XF_3$ लुईस अम्ल तथा $YF_3$ लुईस क्षार है। क्रमशः $XF_3$ तथा $YF_3$ में केंद्रीय परमाणुओं के संकरण क्या हैं?"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "Both $sp^3$",
+                "hi": "दोनों $sp^3$"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "$sp^2$ and $sp^3$",
+                "hi": "$sp^2$ तथा $sp^3$"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "$sp^3$ and $sp^2$",
+                "hi": "$sp^3$ तथा $sp^2$"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "Both $sp^2$",
+                "hi": "दोनों $sp^2$"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-chem-69",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-haloarenes",
+          "chapter": {
+            "en": "Haloalkanes and Haloarenes",
+            "hi": "हैलोऐल्केन एवं हैलोएरीन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Compared with chlorocyclohexane, which statements correctly apply to chlorobenzene? A. The magnitude of negative charge is greater on chlorine. B. The C-Cl bond has partial double-bond character. C. The C-Cl bond is less polar. D. The C-Cl bond is longer due to repulsion between delocalised ring electrons and chlorine lone pairs. E. The C-Cl bond uses an $sp^2$-hybridised carbon orbital. Choose the correct set.",
+            "hi": "क्लोरोसाइक्लोहेक्सेन की तुलना में क्लोरोबेंजीन के लिए कौन-से कथन सही हैं? A. क्लोरीन परमाणु पर ऋणात्मक आवेश का परिमाण अधिक है। B. C-Cl बंध में आंशिक द्विबंध गुण है। C. C-Cl बंध कम ध्रुवीय है। D. ऐरोमैटिक वलय के विस्थानीकृत इलेक्ट्रॉनों तथा क्लोरीन के एकाकी युग्मों के प्रतिकर्षण से C-Cl बंध लंबा होता है। E. C-Cl बंध कार्बन के $sp^2$ संकरित कक्षक से बनता है। सही समूह चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "A, C and E only",
+                "hi": "केवल A, C तथा E"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "B, C and D only",
+                "hi": "केवल B, C तथा D"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "A, D and E only",
+                "hi": "केवल A, D तथा E"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "B, C and E only",
+                "hi": "केवल B, C तथा E"
+              }
+            }
+          ],
+          "correctOptionId": "D"
+        },
+        {
+          "id": "j22-chem-70",
+          "subject": "chemistry",
+          "type": "mcq",
+          "chapterId": "chem-solutions",
+          "chapter": {
+            "en": "Solutions",
+            "hi": "विलयन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Consider two statements about Henry’s law. I. Henry’s law constant $K_H$ is constant with respect to changes in solution concentration over the range where the solution is ideally dilute. II. $K_H$ is the same for a given solute in different solvents. Choose the correct option.",
+            "hi": "हेनरी के नियम के बारे में दो कथनों पर विचार कीजिए। I. आदर्श तनु विलयन की सीमा में सांद्रता बदलने पर हेनरी नियतांक $K_H$ स्थिर रहता है। II. किसी दिए गए विलेय के लिए विभिन्न विलायकों में $K_H$ समान होता है। सही विकल्प चुनिए।"
+          },
+          "options": [
+            {
+              "id": "A",
+              "text": {
+                "en": "Statement I is false but Statement II is true",
+                "hi": "कथन I असत्य है, परंतु कथन II सत्य है"
+              }
+            },
+            {
+              "id": "B",
+              "text": {
+                "en": "Statement I is true but Statement II is false",
+                "hi": "कथन I सत्य है, परंतु कथन II असत्य है"
+              }
+            },
+            {
+              "id": "C",
+              "text": {
+                "en": "Both Statement I and Statement II are true",
+                "hi": "कथन I तथा कथन II दोनों सत्य हैं"
+              }
+            },
+            {
+              "id": "D",
+              "text": {
+                "en": "Both Statement I and Statement II are false",
+                "hi": "कथन I तथा कथन II दोनों असत्य हैं"
+              }
+            }
+          ],
+          "correctOptionId": "B"
+        },
+        {
+          "id": "j22-chem-71",
+          "subject": "chemistry",
+          "type": "numerical",
+          "chapterId": "chem-hydrocarbons",
+          "chapter": {
+            "en": "Hydrocarbons",
+            "hi": "हाइड्रोकार्बन"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "A cycloalkene X consumes one mole of bromine per mole of X on bromination and gives product Y in which the atomic ratio C:Br is 3:1. Find the percentage of bromine in Y (nearest integer). Atomic masses: H=1, C=12, O=16, Br=80.",
+            "hi": "एक साइक्लोऐल्कीन X, ब्रोमीनीकरण पर X के प्रति मोल एक मोल ब्रोमीन ग्रहण करता है तथा उत्पाद Y देता है, जिसमें C:Br परमाणु अनुपात 3:1 है। Y में ब्रोमीन का प्रतिशत निकटतम पूर्णांक तक ज्ञात कीजिए। परमाणु द्रव्यमान: H=1, C=12, O=16, Br=80।"
+          },
+          "correctNumeric": 66
+        },
+        {
+          "id": "j22-chem-72",
+          "subject": "chemistry",
+          "type": "numerical",
+          "chapterId": "chem-electrochemistry",
+          "chapter": {
+            "en": "Electrochemistry",
+            "hi": "विद्युत रसायन"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Consider the electrochemical cell at 298 K: $Pt\\,|\\,HSnO_2^-(aq)\\,|\\,Sn(OH)_6^{2-}(aq)\\,||\\,OH^-(aq)\\,|\\,Bi_2O_3(s)\\,|\\,Bi(s)$. If the reaction quotient is $10^6$, find the cell EMF in units of $10^{-1}\\,\\text V$ (nearest integer). Given $E^\\circ_{Bi_2O_3/Bi,OH^-}=-0.44\\,\\text V$ and $E^\\circ_{[Sn(OH)_6]^{2-}/HSnO_2^-,OH^-}=-0.90\\,\\text V$.",
+            "hi": "298 K पर विद्युत-रासायनिक सेल $Pt\\,|\\,HSnO_2^-(aq)\\,|\\,Sn(OH)_6^{2-}(aq)\\,||\\,OH^-(aq)\\,|\\,Bi_2O_3(s)\\,|\\,Bi(s)$ पर विचार कीजिए। यदि अभिक्रिया भागफल $10^6$ है, तो सेल EMF को $10^{-1}\\,\\text V$ की इकाई में निकटतम पूर्णांक तक ज्ञात कीजिए। दिया है $E^\\circ_{Bi_2O_3/Bi,OH^-}=-0.44\\,\\text V$ तथा $E^\\circ_{[Sn(OH)_6]^{2-}/HSnO_2^-,OH^-}=-0.90\\,\\text V$।"
+          },
+          "correctNumeric": 4
+        },
+        {
+          "id": "j22-chem-73",
+          "subject": "chemistry",
+          "type": "numerical",
+          "chapterId": "chem-chemical-kinetics",
+          "chapter": {
+            "en": "Chemical Kinetics",
+            "hi": "रासायनिक बलगतिकी"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "For two gaseous reactions, the rate constants are $k_1=10^6e^{-30000/T}$ for $X\\rightarrow Y$ and $k_2=10^4e^{-24000/T}$ for $P\\rightarrow Q$. Find the temperature (K) at which the rate constants are equal (nearest integer). Given $\\ln10=2.303$.",
+            "hi": "दो गैसीय अभिक्रियाओं के लिए वेग नियतांक क्रमशः $X\\rightarrow Y$ हेतु $k_1=10^6e^{-30000/T}$ तथा $P\\rightarrow Q$ हेतु $k_2=10^4e^{-24000/T}$ हैं। वह तापमान (K) ज्ञात कीजिए जिस पर दोनों वेग नियतांक समान हों (निकटतम पूर्णांक)। दिया है $\\ln10=2.303$।"
+          },
+          "correctNumeric": 1303
+        },
+        {
+          "id": "j22-chem-74",
+          "subject": "chemistry",
+          "type": "numerical",
+          "chapterId": "chem-organic-analysis",
+          "chapter": {
+            "en": "Organic Analysis: Carius Method",
+            "hi": "कार्बनिक विश्लेषण: कैरियस विधि"
+          },
+          "difficulty": "medium",
+          "prompt": {
+            "en": "Sodium fusion extract of an organic compound Y gives a violet colour in the $CHCl_3$ layer on treatment with $CHCl_3$ and chlorine water. A $0.15\\,g$ sample of Y gives $0.12\\,g$ of silver halide precipitate by Carius method. Find the percentage of halogen in Y (nearest integer). Molar masses: C=12, H=1, Cl=35.5, Br=80, I=127.",
+            "hi": "किसी कार्बनिक यौगिक Y के सोडियम निष्कर्ष को $CHCl_3$ तथा क्लोरीन जल से उपचारित करने पर $CHCl_3$ परत में बैंगनी रंग आता है। Y के $0.15\\,g$ नमूने से कैरियस विधि द्वारा $0.12\\,g$ सिल्वर हैलाइड अवक्षेप प्राप्त होता है। Y में हैलोजन का प्रतिशत निकटतम पूर्णांक तक ज्ञात कीजिए। मोलर द्रव्यमान: C=12, H=1, Cl=35.5, Br=80, I=127।"
+          },
+          "correctNumeric": 43
+        },
+        {
+          "id": "j22-chem-75",
+          "subject": "chemistry",
+          "type": "numerical",
+          "chapterId": "chem-chemical-equilibrium",
+          "chapter": {
+            "en": "Chemical Equilibrium",
+            "hi": "रासायनिक साम्य"
+          },
+          "difficulty": "hard",
+          "prompt": {
+            "en": "Gas $A_2$ dissociates according to $A_2(g)\\rightleftharpoons2A(g)$. At equilibrium the total pressure is 1 bar at 300 K. Standard Gibbs energies of formation are $\\Delta G_f^\\circ(A_2)=-100.00\\,\\text{kJ mol}^{-1}$ and $\\Delta G_f^\\circ(A)=-50.832\\,\\text{kJ mol}^{-1}$. The degree of dissociation is $(x\\times10^{-2})^{1/2}$. Find $x$ (nearest integer). Given $R=8\\,\\text{J mol}^{-1}\\text{K}^{-1}$, $\\log2=0.3010$, $\\log3=0.48$.",
+            "hi": "गैस $A_2$ का वियोजन अभिक्रिया $A_2(g)\\rightleftharpoons2A(g)$ के अनुसार होता है। साम्य पर 300 K तापमान में कुल दाब 1 bar है। निर्माण की मानक गिब्स ऊर्जाएँ $\\Delta G_f^\\circ(A_2)=-100.00\\,\\text{kJ mol}^{-1}$ तथा $\\Delta G_f^\\circ(A)=-50.832\\,\\text{kJ mol}^{-1}$ हैं। वियोजन की मात्रा $(x\\times10^{-2})^{1/2}$ है। $x$ का निकटतम पूर्णांक ज्ञात कीजिए। दिया है $R=8\\,\\text{J mol}^{-1}\\text{K}^{-1}$, $\\log2=0.3010$, $\\log3=0.48$।"
+          },
+          "correctNumeric": 33
+        }
+      ]
+    }
+  ]
+}

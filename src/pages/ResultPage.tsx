@@ -228,18 +228,18 @@ export function ResultPage() {
 
   return (
     <main className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 border-b border-slate-200 pb-5">
-        <div className="space-y-1.5">
-          <p className="text-xs font-medium text-slate-500 font-mono">
+      <div className="flex flex-col gap-4 border-b border-slate-200 pb-5">
+        <div className="space-y-1.5 min-w-0">
+          <p className="text-xs font-medium text-slate-500 font-mono break-all">
             {t.common.testIdLabel}: {testId}
           </p>
-          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 text-balance">
+          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
             {t.result.heading}
           </h1>
           <p className="text-sm text-slate-600">{testTitleResolved.text}</p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2.5 shrink-0 print:hidden">
+        <div className="flex flex-wrap items-center gap-2.5 print:hidden">
           {latestSubmitted && scoreResult && (
             <>
               <button

@@ -123,17 +123,24 @@ export function buildHistoryEntries(
   customTests: Readonly<Record<string, MockTest>>,
   defaultTest: MockTest,
   config: ExamConfig = EXAM_CONFIG,
+  builtInTests: readonly MockTest[] = [],
 ): HistoryEntry[] {
   const entries: HistoryEntry[] = [];
+  const builtInMap = new Map<string, MockTest>();
+  for (const paper of builtInTests) {
+    builtInMap.set(paper.id, paper);
+  }
 
   for (const attempt of attempts) {
     if (attempt.status !== 'submitted' || !attempt.submittedAt) {
       continue;
     }
-    const resolvedTest = customTests[attempt.testId] ?? {
-      ...defaultTest,
-      id: attempt.testId,
-    };
+    const resolvedTest =
+      customTests[attempt.testId] ??
+      builtInMap.get(attempt.testId) ?? {
+        ...defaultTest,
+        id: attempt.testId,
+      };
     const score = scoreAttempt(attempt, resolvedTest, config);
     entries.push({
       attemptId: attempt.id,

@@ -139,4 +139,79 @@ describe('studyHelpers', () => {
     expect(history[1].totalScore).toBe(4);
     expect(history[1].accuracy).toBe(100);
   });
+
+  it('scores multiple built-in papers independently in history', () => {
+    const paper2: MockTest = {
+      id: 'mock-2',
+      title: { en: 'Mock 2', hi: 'मॉक 2' },
+      questions: [
+        {
+          id: 'm2-q1',
+          subject: 'mathematics',
+          type: 'mcq',
+          chapterId: 'vectors',
+          chapter: { en: 'Vectors', hi: 'सदिश' },
+          difficulty: 'easy',
+          prompt: { en: 'Q1' },
+          options: [
+            { id: 'A', text: { en: 'A' } },
+            { id: 'B', text: { en: 'B' } },
+          ],
+          correctOptionId: 'B',
+        },
+        {
+          id: 'm2-q2',
+          subject: 'physics',
+          type: 'numerical',
+          chapterId: 'nlm',
+          chapter: { en: 'Laws of Motion', hi: 'गति के नियम' },
+          difficulty: 'medium',
+          prompt: { en: 'Q2' },
+          correctNumeric: 42,
+        },
+      ],
+    };
+
+    const attempts: Attempt[] = [
+      {
+        id: 'att-p1',
+        testId: 'mock-1',
+        sessionId: 's1',
+        language: 'en',
+        startedAt: '2026-12-01T10:00:00Z',
+        submittedAt: '2026-12-01T10:20:00Z',
+        status: 'submitted',
+        responses: { p1: 'A', p2: 'B' },
+      },
+      {
+        id: 'att-p2',
+        testId: 'mock-2',
+        sessionId: 's1',
+        language: 'en',
+        startedAt: '2026-12-03T10:00:00Z',
+        submittedAt: '2026-12-03T10:15:00Z',
+        status: 'submitted',
+        responses: { 'm2-q1': 'B', 'm2-q2': '42' },
+      },
+    ];
+
+    const history = buildHistoryEntries(
+      attempts,
+      {},
+      STUDY_FIXTURE,
+      EXAM_CONFIG,
+      [STUDY_FIXTURE, paper2],
+    );
+    expect(history).toHaveLength(2);
+    expect(history[0].testId).toBe('mock-2');
+    expect(history[0].testTitle.en).toBe('Mock 2');
+    expect(history[0].totalScore).toBe(8);
+    expect(history[0].maxScore).toBe(8);
+    expect(history[0].percentage).toBe(100);
+
+    expect(history[1].testId).toBe('mock-1');
+    expect(history[1].testTitle.en).toBe('Mock 1');
+    expect(history[1].totalScore).toBe(8);
+    expect(history[1].maxScore).toBe(12);
+  });
 });

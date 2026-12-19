@@ -2,11 +2,8 @@ import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, User } from 'lucide-react';
 import { PaletteBadge } from '@/src/components/PaletteBadge';
-import {
-  EXAM_CONFIG,
-  getTotalConfiguredMarks,
-  getTotalConfiguredQuestions,
-} from '@/src/config/exam';
+import { EXAM_CONFIG } from '@/src/config/exam';
+import { getTestById } from '@/src/data/sampleQuestions';
 import {
   canStartTest,
   findUnfinishedAttempt,
@@ -33,26 +30,27 @@ export function InstructionsPage() {
   const [acknowledged, setAcknowledged] = useState(false);
 
   const testId = id ?? EXAM_CONFIG.defaultTestId;
-  const customTest = customTests[testId] ?? null;
+  const resolvedTest = useMemo(
+    () => customTests[testId] ?? getTestById(testId),
+    [customTests, testId],
+  );
   const t = getTranslations(language);
 
-  const durationMinutes = customTest?.durationMinutes ?? EXAM_CONFIG.durationMinutes;
-  const totalQuestions = customTest
-    ? customTest.questions.length
-    : getTotalConfiguredQuestions(EXAM_CONFIG);
-  const totalMarks = customTest
-    ? customTest.questions.length * EXAM_CONFIG.marking.correct
-    : getTotalConfiguredMarks(EXAM_CONFIG);
+  const durationMinutes =
+    resolvedTest.durationMinutes ?? EXAM_CONFIG.durationMinutes;
+  const totalQuestions = resolvedTest.questions.length;
+  const totalMarks = totalQuestions * EXAM_CONFIG.marking.correct;
 
   const subjectRows = useMemo(() => {
-    if (!customTest) {
-      return EXAM_CONFIG.subjects;
-    }
     return EXAM_CONFIG.subjects
       .map((subject) => {
-        const subset = customTest.questions.filter((q) => q.subject === subject.id);
+        const subset = resolvedTest.questions.filter(
+          (q) => q.subject === subject.id,
+        );
         const mcqCount = subset.filter((q) => q.type === 'mcq').length;
-        const numericalCount = subset.filter((q) => q.type === 'numerical').length;
+        const numericalCount = subset.filter(
+          (q) => q.type === 'numerical',
+        ).length;
         return {
           id: subject.id,
           mcqCount,
@@ -61,11 +59,9 @@ export function InstructionsPage() {
         };
       })
       .filter((row) => row.totalQuestions > 0);
-  }, [customTest]);
+  }, [resolvedTest]);
 
-  const pageTitle = customTest
-    ? resolveLocalizedText(customTest.title, language).text
-    : t.instructions.heading;
+  const pageTitle = resolveLocalizedText(resolvedTest.title, language).text;
 
   const unfinishedAttempt = useMemo(
     () => findUnfinishedAttempt(attempts, testId),

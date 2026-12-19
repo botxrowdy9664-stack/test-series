@@ -12,7 +12,7 @@ import {
 } from 'recharts';
 import { ArrowRight, History } from 'lucide-react';
 import { EXAM_CONFIG } from '@/src/config/exam';
-import { getTestById } from '@/src/data/sampleQuestions';
+import { getTestById, SAMPLE_TESTS } from '@/src/data/sampleQuestions';
 import { formatAttemptTimestamp } from '@/src/lib/attempt';
 import { getTranslations, resolveLocalizedText } from '@/src/lib/i18n';
 import { buildHistoryEntries } from '@/src/lib/studyHelpers';
@@ -30,7 +30,14 @@ export function HistoryPage() {
   const defaultTest = useMemo(() => getTestById(EXAM_CONFIG.defaultTestId), []);
 
   const entries = useMemo(
-    () => buildHistoryEntries(attempts, customTests, defaultTest, EXAM_CONFIG),
+    () =>
+      buildHistoryEntries(
+        attempts,
+        customTests,
+        defaultTest,
+        EXAM_CONFIG,
+        SAMPLE_TESTS,
+      ),
     [attempts, customTests, defaultTest],
   );
 

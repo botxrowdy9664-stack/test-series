@@ -1,23 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import {
-  AlertTriangle,
-  ArrowLeft,
-  Bookmark,
-  Clock,
-  Moon,
-  PenTool,
-  Sun,
-  User,
-  X,
-} from 'lucide-react';
+import { AlertTriangle, ArrowLeft, Clock, User, X } from 'lucide-react';
 import { MathText } from '@/src/components/MathText';
 import { NumericKeypad } from '@/src/components/NumericKeypad';
 import { QuestionPalette } from '@/src/components/QuestionPalette';
-import { ScratchpadDrawer } from '@/src/components/ScratchpadDrawer';
 import { SubmitConfirmModal } from '@/src/components/SubmitConfirmModal';
 import { EXAM_CONFIG } from '@/src/config/exam';
-import { getQuestionsForTest } from '@/src/data/sampleQuestions';
+import { getTestById } from '@/src/data/sampleQuestions';
 import { findUnfinishedAttempt } from '@/src/lib/attempt';
 import {
   countPaletteStatuses,
@@ -38,7 +27,6 @@ import {
   isAttemptExpired,
 } from '@/src/lib/timer';
 import { useAttemptStore } from '@/src/store/useAttemptStore';
-import { useBookmarkStore } from '@/src/store/useBookmarkStore';
 import { useCustomTestStore } from '@/src/store/useCustomTestStore';
 import { useLanguageStore } from '@/src/store/useLanguageStore';
 import { usePreferencesStore } from '@/src/store/usePreferencesStore';
@@ -105,14 +93,7 @@ export function AttemptPage() {
   );
   const submitAttempt = useAttemptStore((state) => state.submitAttempt);
 
-  const bookmarkedIds = useBookmarkStore((state) => state.bookmarkedIds);
-  const toggleBookmark = useBookmarkStore((state) => state.toggleBookmark);
-
-  const examDarkMode = usePreferencesStore((state) => state.examDarkMode);
   const examFontSize = usePreferencesStore((state) => state.examFontSize);
-  const toggleExamDarkMode = usePreferencesStore(
-    (state) => state.toggleExamDarkMode,
-  );
   const increaseFontSize = usePreferencesStore(
     (state) => state.increaseFontSize,
   );
@@ -121,19 +102,22 @@ export function AttemptPage() {
   );
 
   const [submitModalOpen, setSubmitModalOpen] = useState(false);
-  const [scratchpadOpen, setScratchpadOpen] = useState(false);
   const [integrityAlert, setIntegrityAlert] = useState<
-    null | { kind: 'tab' | 'fullscreen'; count: number }
+    | null
+    | { kind: 'tab' | 'fullscreen'; count: number }
+    | { kind: 'keyboard' | 'context' }
   >(null);
+  const lockAlertTimerRef = useRef<number | null>(null);
 
   const customTests = useCustomTestStore((state) => state.customTests);
-  const customTest = customTests[testId] ?? null;
-
-  const questions = useMemo(
-    () => customTest?.questions ?? getQuestionsForTest(testId),
-    [customTest, testId],
+  const resolvedTest = useMemo(
+    () => customTests[testId] ?? getTestById(testId),
+    [customTests, testId],
   );
-  const durationMinutes = customTest?.durationMinutes ?? EXAM_CONFIG.durationMinutes;
+  const questions = resolvedTest.questions;
+  const durationMinutes =
+    resolvedTest.durationMinutes ?? EXAM_CONFIG.durationMinutes;
+
   const visibleSubjects = useMemo(
     () =>
       EXAM_CONFIG.subjects.filter((subject) =>
@@ -187,9 +171,7 @@ export function AttemptPage() {
     }
 
     ensureAttemptSession(testId, questions);
-    setRemainingSeconds(
-      getRemainingSeconds(startedAt, durationMinutes),
-    );
+    setRemainingSeconds(getRemainingSeconds(startedAt, durationMinutes));
 
     const syncRemaining = (): void => {
       const next = getRemainingSeconds(startedAt, durationMinutes);
@@ -257,6 +239,42 @@ export function AttemptPage() {
       wasFullscreenRef.current = isNowFullscreen;
     };
 
+    const showLockWarning = (kind: 'keyboard' | 'context'): void => {
+      setIntegrityAlert({ kind });
+      if (lockAlertTimerRef.current !== null) {
+        window.clearTimeout(lockAlertTimerRef.current);
+      }
+      lockAlertTimerRef.current = window.setTimeout(() => {
+        setIntegrityAlert((prev) => (prev?.kind === kind ? null : prev));
+        lockAlertTimerRef.current = null;
+      }, 3500);
+    };
+
+    const handleBlockedKey = (event: KeyboardEvent): void => {
+      event.preventDefault();
+      event.stopPropagation();
+      if (event.type === 'keydown' && !event.repeat) {
+        showLockWarning('keyboard');
+      }
+    };
+
+    const handleBlockedContextOrClipboard = (event: Event): void => {
+      event.preventDefault();
+      event.stopPropagation();
+      if (event.type === 'contextmenu' || event.type === 'copy' || event.type === 'cut' || event.type === 'paste') {
+        showLockWarning('context');
+      }
+    };
+
+    window.addEventListener('keydown', handleBlockedKey, { capture: true });
+    window.addEventListener('keypress', handleBlockedKey, { capture: true });
+    window.addEventListener('keyup', handleBlockedKey, { capture: true });
+    document.addEventListener('contextmenu', handleBlockedContextOrClipboard, { capture: true });
+    document.addEventListener('copy', handleBlockedContextOrClipboard, { capture: true });
+    document.addEventListener('cut', handleBlockedContextOrClipboard, { capture: true });
+    document.addEventListener('paste', handleBlockedContextOrClipboard, { capture: true });
+    document.addEventListener('dragstart', handleBlockedContextOrClipboard, { capture: true });
+
     window.addEventListener('beforeunload', handleBeforeUnload);
     window.addEventListener('pagehide', handlePageHide);
     window.addEventListener('focus', handleFocus);
@@ -265,6 +283,18 @@ export function AttemptPage() {
 
     return () => {
       window.clearInterval(intervalId);
+      if (lockAlertTimerRef.current !== null) {
+        window.clearTimeout(lockAlertTimerRef.current);
+        lockAlertTimerRef.current = null;
+      }
+      window.removeEventListener('keydown', handleBlockedKey, { capture: true });
+      window.removeEventListener('keypress', handleBlockedKey, { capture: true });
+      window.removeEventListener('keyup', handleBlockedKey, { capture: true });
+      document.removeEventListener('contextmenu', handleBlockedContextOrClipboard, { capture: true });
+      document.removeEventListener('copy', handleBlockedContextOrClipboard, { capture: true });
+      document.removeEventListener('cut', handleBlockedContextOrClipboard, { capture: true });
+      document.removeEventListener('paste', handleBlockedContextOrClipboard, { capture: true });
+      document.removeEventListener('dragstart', handleBlockedContextOrClipboard, { capture: true });
       window.removeEventListener('beforeunload', handleBeforeUnload);
       window.removeEventListener('pagehide', handlePageHide);
       window.removeEventListener('focus', handleFocus);
@@ -370,18 +400,12 @@ export function AttemptPage() {
     currentQuestion.prompt,
     language,
   );
-  const isBookmarked = bookmarkedIds.includes(currentQuestion.id);
   const promptTextClass = PROMPT_SIZE_CLASS[examFontSize];
   const optionTextClass = OPTION_SIZE_CLASS[examFontSize];
+  const paperTitle = resolveLocalizedText(resolvedTest.title, language).text;
 
   return (
-    <div
-      className={`min-h-screen lg:h-screen flex flex-col lg:overflow-hidden transition-colors ${
-        examDarkMode
-          ? 'bg-slate-950 text-slate-100'
-          : 'bg-white text-slate-900'
-      }`}
-    >
+    <div className="min-h-screen lg:h-screen bg-white text-slate-900 flex flex-col lg:overflow-hidden select-none">
       <header className="bg-blue-900 text-white border-b border-blue-950 shrink-0">
         <div className="px-3 sm:px-6 h-14 flex items-center justify-between gap-2 sm:gap-3">
           <div className="flex items-center gap-3 min-w-0">
@@ -391,8 +415,8 @@ export function AttemptPage() {
             <span className="hidden sm:inline text-blue-300" aria-hidden="true">
               ·
             </span>
-            <span className="hidden sm:inline text-xs font-mono text-blue-100 truncate">
-              {testId}
+            <span className="hidden sm:inline text-xs font-medium text-blue-100 truncate">
+              {paperTitle}
             </span>
           </div>
 
@@ -471,9 +495,13 @@ export function AttemptPage() {
                 ? interpolate(t.attempt.integrity.tabSwitchWarning, {
                     count: integrityAlert.count,
                   })
-                : interpolate(t.attempt.integrity.fullscreenExitWarning, {
-                    count: integrityAlert.count,
-                  })}
+                : integrityAlert.kind === 'fullscreen'
+                  ? interpolate(t.attempt.integrity.fullscreenExitWarning, {
+                      count: integrityAlert.count,
+                    })
+                  : integrityAlert.kind === 'keyboard'
+                    ? t.attempt.integrity.keyboardBlockedWarning
+                    : t.attempt.integrity.contextMenuBlockedWarning}
             </span>
           </span>
           <button
@@ -487,13 +515,7 @@ export function AttemptPage() {
         </div>
       )}
 
-      <div
-        className={`border-b px-3 sm:px-6 shrink-0 ${
-          examDarkMode
-            ? 'bg-slate-900 border-slate-700'
-            : 'bg-slate-100 border-slate-300'
-        }`}
-      >
+      <div className="bg-slate-100 border-b border-slate-300 px-3 sm:px-6 shrink-0">
         <div
           role="tablist"
           aria-label={t.attempt.subjectsLabel}
@@ -508,12 +530,10 @@ export function AttemptPage() {
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => handleSubjectTab(subject.id)}
-                className={`whitespace-nowrap shrink-0 px-4 py-2.5 text-sm font-semibold border-b-2 transition-colors min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-500 ${
+                className={`whitespace-nowrap shrink-0 px-4 py-2.5 text-sm font-semibold border-b-2 transition-colors min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-700 ${
                   isActive
                     ? 'bg-blue-700 text-white border-blue-900'
-                    : examDarkMode
-                      ? 'bg-transparent text-slate-300 border-transparent hover:bg-slate-800 hover:text-white'
-                      : 'bg-transparent text-slate-700 border-transparent hover:bg-slate-200 hover:text-slate-900'
+                    : 'bg-transparent text-slate-700 border-transparent hover:bg-slate-200 hover:text-slate-900'
                 }`}
               >
                 {t.subjects[subject.id]}
@@ -524,68 +544,35 @@ export function AttemptPage() {
       </div>
 
       <div className="flex-1 grid grid-cols-1 lg:grid-cols-[1fr_320px] min-h-0">
-        <main
-          className={`flex flex-col min-h-0 ${
-            examDarkMode ? 'bg-slate-950' : 'bg-white'
-          }`}
-        >
-          <div
-            className={`px-4 sm:px-6 py-2.5 border-b flex flex-wrap items-center justify-between gap-2 shrink-0 ${
-              examDarkMode
-                ? 'border-slate-800 bg-slate-900/80'
-                : 'border-slate-200 bg-slate-50/70'
-            }`}
-          >
+        <main className="flex flex-col min-h-0 bg-white">
+          <div className="px-4 sm:px-6 py-2.5 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2 shrink-0 bg-slate-50/70">
             <div className="flex items-center gap-2 text-sm">
-              <span
-                className={`font-bold tabular-nums ${
-                  examDarkMode ? 'text-slate-100' : 'text-slate-900'
-                }`}
-              >
+              <span className="font-bold text-slate-900 tabular-nums">
                 {t.attempt.questionNumberPrefix} {currentQuestionIndex + 1}
               </span>
-              <span
-                className={examDarkMode ? 'text-slate-600' : 'text-slate-300'}
-                aria-hidden="true"
-              >
+              <span className="text-slate-300" aria-hidden="true">
                 ·
               </span>
-              <span
-                className={`text-xs font-medium ${
-                  examDarkMode ? 'text-slate-300' : 'text-slate-600'
-                }`}
-              >
+              <span className="text-xs font-medium text-slate-600">
                 {currentQuestion.type === 'mcq'
                   ? t.attempt.questionTypeMcq
                   : t.attempt.questionTypeNumerical}
               </span>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2">
-              <span
-                className={`text-xs sm:text-sm font-semibold font-mono tabular-nums mr-1 ${
-                  examDarkMode ? 'text-slate-200' : 'text-slate-800'
-                }`}
-              >
+            <div className="flex items-center gap-2.5">
+              <span className="text-xs sm:text-sm font-semibold font-mono text-slate-800 tabular-nums">
                 {marksLabel}
               </span>
 
-              <div
-                className={`inline-flex items-center rounded-sm border overflow-hidden ${
-                  examDarkMode ? 'border-slate-700' : 'border-slate-300'
-                }`}
-              >
+              <div className="inline-flex items-center rounded-sm border border-slate-300 overflow-hidden">
                 <button
                   type="button"
                   onClick={decreaseFontSize}
                   disabled={examFontSize === 'sm'}
                   aria-label={t.study.tools.decreaseFont}
                   title={t.study.tools.decreaseFont}
-                  className={`px-2 py-1 text-xs font-bold min-h-[32px] transition-colors disabled:opacity-40 disabled:cursor-not-allowed ${
-                    examDarkMode
-                      ? 'bg-slate-800 text-slate-200 hover:bg-slate-700 border-r border-slate-700'
-                      : 'bg-white text-slate-700 hover:bg-slate-100 border-r border-slate-300'
-                  }`}
+                  className="px-2 py-1 text-xs font-bold min-h-[32px] bg-white text-slate-700 hover:bg-slate-100 border-r border-slate-300 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
                 >
                   A-
                 </button>
@@ -595,106 +582,24 @@ export function AttemptPage() {
                   disabled={examFontSize === 'lg'}
                   aria-label={t.study.tools.increaseFont}
                   title={t.study.tools.increaseFont}
-                  className={`px-2 py-1 text-xs font-bold min-h-[32px] transition-colors disabled:opacity-40 disabled:cursor-not-allowed ${
-                    examDarkMode
-                      ? 'bg-slate-800 text-slate-200 hover:bg-slate-700'
-                      : 'bg-white text-slate-700 hover:bg-slate-100'
-                  }`}
+                  className="px-2 py-1 text-xs font-bold min-h-[32px] bg-white text-slate-700 hover:bg-slate-100 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
                 >
                   A+
                 </button>
               </div>
-
-              <button
-                type="button"
-                aria-pressed={isBookmarked}
-                onClick={() => toggleBookmark(currentQuestion.id)}
-                className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-semibold rounded-sm border min-h-[32px] transition-colors ${
-                  isBookmarked
-                    ? examDarkMode
-                      ? 'bg-amber-900/50 text-amber-200 border-amber-600'
-                      : 'bg-amber-50 text-amber-800 border-amber-300'
-                    : examDarkMode
-                      ? 'bg-slate-800 text-slate-200 border-slate-700 hover:bg-slate-700'
-                      : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100'
-                }`}
-              >
-                <Bookmark
-                  className={`w-3.5 h-3.5 ${isBookmarked ? 'fill-current' : ''}`}
-                  aria-hidden="true"
-                />
-                <span className="hidden sm:inline">
-                  {isBookmarked
-                    ? t.study.bookmarks.bookmarkSaved
-                    : t.study.bookmarks.bookmarkAdd}
-                </span>
-              </button>
-
-              <button
-                type="button"
-                aria-pressed={scratchpadOpen}
-                onClick={() => setScratchpadOpen((open) => !open)}
-                className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs font-semibold rounded-sm border min-h-[32px] transition-colors ${
-                  scratchpadOpen
-                    ? 'bg-blue-700 text-white border-blue-700'
-                    : examDarkMode
-                      ? 'bg-slate-800 text-slate-200 border-slate-700 hover:bg-slate-700'
-                      : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100'
-                }`}
-              >
-                <PenTool className="w-3.5 h-3.5" aria-hidden="true" />
-                <span className="hidden sm:inline">
-                  {t.study.tools.scratchpad}
-                </span>
-              </button>
-
-              <button
-                type="button"
-                aria-pressed={examDarkMode}
-                aria-label={
-                  examDarkMode
-                    ? t.study.tools.darkModeOff
-                    : t.study.tools.darkModeOn
-                }
-                title={
-                  examDarkMode
-                    ? t.study.tools.darkModeOff
-                    : t.study.tools.darkModeOn
-                }
-                onClick={toggleExamDarkMode}
-                className={`inline-flex items-center justify-center w-8 min-h-[32px] rounded-sm border transition-colors ${
-                  examDarkMode
-                    ? 'bg-slate-800 text-amber-300 border-slate-700 hover:bg-slate-700'
-                    : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100'
-                }`}
-              >
-                {examDarkMode ? (
-                  <Sun className="w-3.5 h-3.5" aria-hidden="true" />
-                ) : (
-                  <Moon className="w-3.5 h-3.5" aria-hidden="true" />
-                )}
-              </button>
             </div>
           </div>
 
           <div className="flex-1 lg:overflow-y-auto px-4 sm:px-6 py-6 space-y-6">
             {resolvedPrompt.usedFallback && (
-              <p
-                className={`text-xs font-medium border rounded-sm px-3 py-2 max-w-3xl ${
-                  examDarkMode
-                    ? 'text-amber-200 bg-amber-950/60 border-amber-700'
-                    : 'text-amber-900 bg-amber-50 border-amber-200'
-                }`}
-              >
+              <p className="text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 rounded-sm px-3 py-2 max-w-3xl">
                 {t.attempt.translationFallbackNotice}
               </p>
             )}
 
             <div
               data-testid="question-prompt"
-              className={`${promptTextClass} leading-relaxed max-w-3xl ${
-                examDarkMode ? 'text-slate-100' : 'text-slate-900'
-              }`}
+              className={`${promptTextClass} text-slate-900 leading-relaxed max-w-3xl`}
             >
               <MathText text={resolvedPrompt.text} />
             </div>
@@ -717,12 +622,8 @@ export function AttemptPage() {
                       htmlFor={radioId}
                       className={`flex items-start gap-3 p-3.5 rounded-sm border cursor-pointer transition-colors min-h-[48px] ${
                         isSelected
-                          ? examDarkMode
-                            ? 'border-blue-400 bg-blue-950/70'
-                            : 'border-blue-700 bg-blue-50/60'
-                          : examDarkMode
-                            ? 'border-slate-700 bg-slate-900 hover:bg-slate-800'
-                            : 'border-slate-300 bg-white hover:bg-slate-50'
+                          ? 'border-blue-700 bg-blue-50/60'
+                          : 'border-slate-300 bg-white hover:bg-slate-50'
                       }`}
                     >
                       <input
@@ -740,18 +641,10 @@ export function AttemptPage() {
                         }
                         className="mt-1 h-4 w-4 shrink-0 accent-blue-700 cursor-pointer"
                       />
-                      <span
-                        className={`text-sm font-semibold shrink-0 mt-0.5 ${
-                          examDarkMode ? 'text-slate-300' : 'text-slate-600'
-                        }`}
-                      >
+                      <span className="text-sm font-semibold text-slate-600 shrink-0 mt-0.5">
                         ({option.id})
                       </span>
-                      <span
-                        className={`${optionTextClass} leading-snug ${
-                          examDarkMode ? 'text-slate-100' : 'text-slate-900'
-                        }`}
-                      >
+                      <span className={`${optionTextClass} text-slate-900 leading-snug`}>
                         <MathText text={resolvedOption.text} />
                       </span>
                     </label>
@@ -762,7 +655,6 @@ export function AttemptPage() {
               <NumericKeypad
                 inputId={`numerical-${currentQuestion.id}`}
                 value={currentResponse}
-                darkMode={examDarkMode}
                 onChange={(nextValue) =>
                   setQuestionResponse(testId, currentQuestion.id, nextValue)
                 }
@@ -771,33 +663,19 @@ export function AttemptPage() {
             )}
           </div>
 
-          <div
-            className={`border-t px-4 sm:px-6 py-3 flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 shrink-0 ${
-              examDarkMode
-                ? 'border-slate-700 bg-slate-900'
-                : 'border-slate-300 bg-slate-50'
-            }`}
-          >
+          <div className="border-t border-slate-300 bg-slate-50 px-4 sm:px-6 py-3 flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-2.5 shrink-0">
             <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center gap-2">
               <button
                 type="button"
                 onClick={() => markForReviewAndNext(testId, questions)}
-                className={`col-span-2 sm:col-span-1 px-4 py-2 text-xs sm:text-sm font-semibold border rounded-sm transition-colors whitespace-nowrap min-h-[42px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-700 ${
-                  examDarkMode
-                    ? 'text-purple-200 bg-slate-800 border-purple-500 hover:bg-purple-950/60'
-                    : 'text-purple-800 bg-white border-purple-400 hover:bg-purple-50'
-                }`}
+                className="col-span-2 sm:col-span-1 px-4 py-2 text-xs sm:text-sm font-semibold text-purple-800 bg-white border border-purple-400 rounded-sm hover:bg-purple-50 transition-colors whitespace-nowrap min-h-[42px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-700"
               >
                 {t.attempt.buttons.markForReviewAndNext}
               </button>
               <button
                 type="button"
                 onClick={() => clearResponse(testId, currentQuestion.id)}
-                className={`px-4 py-2 text-xs sm:text-sm font-semibold border rounded-sm transition-colors whitespace-nowrap min-h-[42px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${
-                  examDarkMode
-                    ? 'text-slate-200 bg-slate-800 border-slate-600 hover:bg-slate-700'
-                    : 'text-slate-700 bg-white border-slate-300 hover:bg-slate-100'
-                }`}
+                className="px-4 py-2 text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 rounded-sm hover:bg-slate-100 transition-colors whitespace-nowrap min-h-[42px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
               >
                 {t.attempt.buttons.clearResponse}
               </button>
@@ -805,11 +683,7 @@ export function AttemptPage() {
                 type="button"
                 disabled={!hasPrevious}
                 onClick={() => goPrevious(testId, questions)}
-                className={`px-4 py-2 text-xs sm:text-sm font-semibold border rounded-sm disabled:cursor-not-allowed transition-colors whitespace-nowrap min-h-[42px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 ${
-                  examDarkMode
-                    ? 'text-slate-200 bg-slate-800 border-slate-600 hover:bg-slate-700 disabled:text-slate-500 disabled:bg-slate-900'
-                    : 'text-slate-800 bg-white border-slate-300 hover:bg-slate-100 disabled:text-slate-400 disabled:bg-slate-100'
-                }`}
+                className="px-4 py-2 text-xs sm:text-sm font-semibold text-slate-800 bg-white border border-slate-300 rounded-sm hover:bg-slate-100 disabled:text-slate-400 disabled:bg-slate-100 disabled:cursor-not-allowed transition-colors whitespace-nowrap min-h-[42px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
               >
                 {t.attempt.buttons.previous}
               </button>
@@ -837,19 +711,11 @@ export function AttemptPage() {
           questionNumberPrefix={t.attempt.questionNumberPrefix}
           title={t.attempt.paletteTitle}
           subtitle={t.attempt.paletteSectionSubtitle}
-          darkMode={examDarkMode}
           onSelectQuestion={(targetId) =>
             goToQuestion(testId, questions, targetId)
           }
         />
       </div>
-
-      <ScratchpadDrawer
-        open={scratchpadOpen}
-        darkMode={examDarkMode}
-        labels={t.study.tools}
-        onClose={() => setScratchpadOpen(false)}
-      />
 
       <SubmitConfirmModal
         open={submitModalOpen}

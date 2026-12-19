@@ -5,9 +5,7 @@ import type { FontSizeLevel } from '@/src/types';
 const FONT_SIZE_ORDER: readonly FontSizeLevel[] = ['sm', 'md', 'lg'];
 
 interface PreferencesState {
-  examDarkMode: boolean;
   examFontSize: FontSizeLevel;
-  toggleExamDarkMode: () => void;
   increaseFontSize: () => void;
   decreaseFontSize: () => void;
 }
@@ -15,11 +13,7 @@ interface PreferencesState {
 export const usePreferencesStore = create<PreferencesState>()(
   persist(
     (set) => ({
-      examDarkMode: false,
       examFontSize: 'md',
-      toggleExamDarkMode: () => {
-        set((state) => ({ examDarkMode: !state.examDarkMode }));
-      },
       increaseFontSize: () => {
         set((state) => {
           const idx = FONT_SIZE_ORDER.indexOf(state.examFontSize);
