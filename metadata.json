@@ -1,0 +1,6 @@
+{
+  "name": "JEE Main Mock Test",
+  "description": "No-login JEE Main mock test platform with an NTA-style CBT environment and detailed post-test analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
